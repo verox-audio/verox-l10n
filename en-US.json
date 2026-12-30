@@ -41,7 +41,7 @@
         "HELP_HAT": "Select the audio HAT the {{.constants.GLOBAL_PROD_NAME}} needs to use.",
         "HDMI": "Audio HDMI",
         "HELP_HDMI": "Select to enable HDMI audio output. This can be used in parallel with an Audio HAT and/or USB audio.",
-        "DAPM": "Dynamic Audio Power Mgt",
+        "DAPM": "Power off when idle",
         "HELP_DAPM": "Enable Dynamic Audio Power Management (ALSA DAPM). This disables the output on certain HAT's (after a time-out) when idling.",
         "USB": "Audio USB",
         "HELP_USB": "Select to enable USB audio. This can be used in parallel with an Audio HAT.",
@@ -50,7 +50,13 @@
         "USB_FORCE_VOLUME_LEVEL": "Force Volume Level",
         "HELP_USB_FORCE_VOLUME_LEVEL": "USB volume level (%) on connect.",
         "USB_AUTO_SUSPEND": "USB Auto Suspend",
-        "HELP_USB_AUTO_SUSPEND": "Enable USB auto suspend. Not all DAC's support this, so be careful!"
+        "HELP_USB_AUTO_SUSPEND": "Enable USB auto suspend. Not all DAC's support this, so be careful!",
+        "STATUS_IN_USE": "In use",
+        "STATUS_IN_USE_BY": "In use by",
+        "STATUS_NOT_IN_USE": "Not in use",
+        "STATUS_NOT_ACTIVE": "Not active",
+        "STATUS_AFTER_RESTART": "Active after a restart",
+        "STATUS_NO_DAC": "No DAC found"
     },
     "NETWORK": {
         "INTRO_TEXT": "This section contains the network settings for {{.constants.GLOBAL_PROD_NAME}}'s network configuration.",

@@ -37,7 +37,6 @@
         "HELP_HAT": "Seleziona l'HAT audio che {{.constants.GLOBAL_PROD_NAME}} deve utilizzare.",
         "HDMI": "Audio HDMI",
         "HELP_HDMI": "Seleziona per abilitare l'uscita audio HDMI. Può essere usata in parallelo a un HAT audio e/o all'audio USB.",
-        "DAPM": "Gestione dinamica dell'alimentazione audio",
         "HELP_DAPM": "Abilita il Dynamic Audio Power Management (ALSA DAPM). Su alcuni HAT disattiva l'uscita (dopo un timeout) quando sono inattivi.",
         "USB": "Audio USB",
         "HELP_USB": "Seleziona per abilitare l'audio USB. Può essere usato in parallelo a un HAT audio.",

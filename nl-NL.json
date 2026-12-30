@@ -31,7 +31,6 @@
         "INTRO_TEXT": "Dit gedeelte bevat de audio instellingen voor {{.constants.GLOBAL_PROD_NAME}} die vereist zijn om als eindpunt te kunnen functioneren.",
         "HAT": "Audio HAT",
         "HELP_HAT": "Selecteer de audio HAT die door {{.constants.GLOBAL_PROD_NAME}} gebruikt moet worden.",
-        "DAPM": "Dynamic Audio Power Mgt",
         "HELP_DAPM": "Zet Dynamic Audio Power Management (ALSA DAPM) aan. Dit zet (op sommige HAT's) de uitgang uit na een bepaalde tijd als er geen activiteit is.",
         "USB": "Audio USB",
         "HELP_USB": "Selecteer om USB audio te ondersteunen. Dit kan ook in parallel met een audio HAT.",

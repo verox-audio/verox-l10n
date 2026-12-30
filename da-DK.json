@@ -34,7 +34,6 @@
         "HELP_HAT": "Vælg den audio HAT, som {{.constants.GLOBAL_PROD_NAME}} skal bruge.",
         "HDMI": "Lyd via HDMI",
         "HELP_HDMI": "Vælg for at aktivere HDMI-lydudgang. Kan bruges samtidig med en audio HAT og/eller USB-lyd.",
-        "DAPM": "Dynamisk strømstyring af lyd",
         "HELP_DAPM": "Aktivér Dynamic Audio Power Management (ALSA DAPM). Dette deaktiverer udgangen på visse HAT'er (efter en timeout), når der ikke afspilles noget.",
         "USB": "Lyd via USB",
         "HELP_USB": "Vælg for at aktivere USB-lyd. Kan bruges samtidig med en audio HAT.",

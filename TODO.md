@@ -15,6 +15,13 @@ The following (sub)keys are missing:
 |           | GENERAL         | OFF                                 | missing |
 |           | GENERAL         | SHOW_PASSWORD                       | missing |
 |           | GENERAL         | HIDE_PASSWORD                       | missing |
+|           | AUDIO           | DAPM                                | missing |
+|           | AUDIO           | STATUS_IN_USE                       | missing |
+|           | AUDIO           | STATUS_IN_USE_BY                    | missing |
+|           | AUDIO           | STATUS_NOT_IN_USE                   | missing |
+|           | AUDIO           | STATUS_NOT_ACTIVE                   | missing |
+|           | AUDIO           | STATUS_AFTER_RESTART                | missing |
+|           | AUDIO           | STATUS_NO_DAC                       | missing |
 |           | NETWORK         | ENABLING_INTERFACES                 | missing |
 |           | NETWORK         | DISABLING_INTERFACES                | missing |
 |           | NETWORK         | SCANNING                            | missing |
@@ -127,6 +134,13 @@ The following (sub)keys are missing:
 |           | GENERAL         | OFF                                 | missing |
 |           | GENERAL         | SHOW_PASSWORD                       | missing |
 |           | GENERAL         | HIDE_PASSWORD                       | missing |
+|           | AUDIO           | DAPM                                | missing |
+|           | AUDIO           | STATUS_IN_USE                       | missing |
+|           | AUDIO           | STATUS_IN_USE_BY                    | missing |
+|           | AUDIO           | STATUS_NOT_IN_USE                   | missing |
+|           | AUDIO           | STATUS_NOT_ACTIVE                   | missing |
+|           | AUDIO           | STATUS_AFTER_RESTART                | missing |
+|           | AUDIO           | STATUS_NO_DAC                       | missing |
 |           | NETWORK         | ENABLING_INTERFACES                 | missing |
 |           | NETWORK         | DISABLING_INTERFACES                | missing |
 |           | NETWORK         | SCANNING                            | missing |
@@ -234,6 +248,13 @@ The following (sub)keys are missing:
 |           | INTEGRATIONS    | (whole section)                     | missing |
 | **en-GB** | GENERAL         | SHOW_PASSWORD                       | missing |
 |           | GENERAL         | HIDE_PASSWORD                       | missing |
+|           | AUDIO           | DAPM                                | missing |
+|           | AUDIO           | STATUS_IN_USE                       | missing |
+|           | AUDIO           | STATUS_IN_USE_BY                    | missing |
+|           | AUDIO           | STATUS_NOT_IN_USE                   | missing |
+|           | AUDIO           | STATUS_NOT_ACTIVE                   | missing |
+|           | AUDIO           | STATUS_AFTER_RESTART                | missing |
+|           | AUDIO           | STATUS_NO_DAC                       | missing |
 |           | DISPLAY         | INTRO_TEXT                          | missing |
 |           | DISPLAY         | HELP_ROON_DEFAULT_ZONE              | missing |
 |           | DISPLAY         | SOURCE                              | missing |
@@ -269,6 +290,13 @@ The following (sub)keys are missing:
 |           | GENERAL         | OFF                                 | missing |
 |           | GENERAL         | SHOW_PASSWORD                       | missing |
 |           | GENERAL         | HIDE_PASSWORD                       | missing |
+|           | AUDIO           | DAPM                                | missing |
+|           | AUDIO           | STATUS_IN_USE                       | missing |
+|           | AUDIO           | STATUS_IN_USE_BY                    | missing |
+|           | AUDIO           | STATUS_NOT_IN_USE                   | missing |
+|           | AUDIO           | STATUS_NOT_ACTIVE                   | missing |
+|           | AUDIO           | STATUS_AFTER_RESTART                | missing |
+|           | AUDIO           | STATUS_NO_DAC                       | missing |
 |           | NETWORK         | ENABLING_INTERFACES                 | missing |
 |           | NETWORK         | DISABLING_INTERFACES                | missing |
 |           | NETWORK         | SCANNING                            | missing |
@@ -376,6 +404,13 @@ The following (sub)keys are missing:
 |           | INTEGRATIONS    | (whole section)                     | missing |
 | **hu-HU** | GENERAL         | SHOW_PASSWORD                       | missing |
 |           | GENERAL         | HIDE_PASSWORD                       | missing |
+|           | AUDIO           | DAPM                                | missing |
+|           | AUDIO           | STATUS_IN_USE                       | missing |
+|           | AUDIO           | STATUS_IN_USE_BY                    | missing |
+|           | AUDIO           | STATUS_NOT_IN_USE                   | missing |
+|           | AUDIO           | STATUS_NOT_ACTIVE                   | missing |
+|           | AUDIO           | STATUS_AFTER_RESTART                | missing |
+|           | AUDIO           | STATUS_NO_DAC                       | missing |
 |           | DISPLAY         | INTRO_TEXT                          | missing |
 |           | DISPLAY         | HELP_ROON_DEFAULT_ZONE              | missing |
 |           | DISPLAY         | SOURCE                              | missing |
@@ -408,6 +443,13 @@ The following (sub)keys are missing:
 |           | GENERAL         | OFF                                 | missing |
 |           | GENERAL         | SHOW_PASSWORD                       | missing |
 |           | GENERAL         | HIDE_PASSWORD                       | missing |
+|           | AUDIO           | DAPM                                | missing |
+|           | AUDIO           | STATUS_IN_USE                       | missing |
+|           | AUDIO           | STATUS_IN_USE_BY                    | missing |
+|           | AUDIO           | STATUS_NOT_IN_USE                   | missing |
+|           | AUDIO           | STATUS_NOT_ACTIVE                   | missing |
+|           | AUDIO           | STATUS_AFTER_RESTART                | missing |
+|           | AUDIO           | STATUS_NO_DAC                       | missing |
 |           | NETWORK         | ENABLING_INTERFACES                 | missing |
 |           | NETWORK         | DISABLING_INTERFACES                | missing |
 |           | NETWORK         | SCANNING                            | missing |
@@ -610,6 +652,13 @@ The following (sub)keys are missing:
 |           | GENERAL         | HIDE_PASSWORD                       | missing |
 |           | AUDIO           | HDMI                                | missing |
 |           | AUDIO           | HELP_HDMI                           | missing |
+|           | AUDIO           | DAPM                                | missing |
+|           | AUDIO           | STATUS_IN_USE                       | missing |
+|           | AUDIO           | STATUS_IN_USE_BY                    | missing |
+|           | AUDIO           | STATUS_NOT_IN_USE                   | missing |
+|           | AUDIO           | STATUS_NOT_ACTIVE                   | missing |
+|           | AUDIO           | STATUS_AFTER_RESTART                | missing |
+|           | AUDIO           | STATUS_NO_DAC                       | missing |
 |           | NETWORK         | ENABLING_INTERFACES                 | missing |
 |           | NETWORK         | DISABLING_INTERFACES                | missing |
 |           | NETWORK         | SCANNING                            | missing |
@@ -712,7 +761,14 @@ The following (sub)keys are missing:
 |           | LOGOUT          | (whole section)                     | missing |
 |           | SERVICES        | (whole section)                     | missing |
 |           | INTEGRATIONS    | (whole section)                     | missing |
-| **pl-PL** | DISPLAY         | INTRO_TEXT                          | missing |
+| **pl-PL** | AUDIO           | DAPM                                | missing |
+|           | AUDIO           | STATUS_IN_USE                       | missing |
+|           | AUDIO           | STATUS_IN_USE_BY                    | missing |
+|           | AUDIO           | STATUS_NOT_IN_USE                   | missing |
+|           | AUDIO           | STATUS_NOT_ACTIVE                   | missing |
+|           | AUDIO           | STATUS_AFTER_RESTART                | missing |
+|           | AUDIO           | STATUS_NO_DAC                       | missing |
+|           | DISPLAY         | INTRO_TEXT                          | missing |
 |           | DISPLAY         | HELP_ROON_DEFAULT_ZONE              | missing |
 |           | DISPLAY         | HELP_SOURCE                         | missing |
 |           | REMOTE          | HELP_CONTROLS                       | missing |

@@ -39,7 +39,6 @@
         "HELP_HAT": "Válassza ki a {{.constants.GLOBAL_PROD_NAME}} által használandó audio HAT-ot.",
         "HDMI": "HDMI-audio",
         "HELP_HDMI": "Engedélyezi a HDMI-hangkimenetet. Ez audio HAT-tal és/vagy USB-audióval párhuzamosan is használható.",
-        "DAPM": "Dinamikus audioenergia-kezelés",
         "HELP_DAPM": "Engedélyezi a dinamikus audioenergia-kezelést (ALSA DAPM). Inaktivitás esetén bizonyos HAT-ok kimenetét egy idő után letiltja.",
         "USB": "USB-audio",
         "HELP_USB": "Engedélyezi az USB-audiót. Ez audio HAT-tal párhuzamosan is használható.",
