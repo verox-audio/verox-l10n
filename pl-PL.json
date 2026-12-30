@@ -135,11 +135,6 @@
         "UPDATE_CHANNEL": "Kanał Aktualizacji",
         "HELP_UPDATE_CHANNEL": "Kanał, którego {{.constants.GLOBAL_PROD_NAME}} używa do aktualizacji. Domyślnym kanałem jest kanał 'Stable'.",
         "AUTO_UPDATE": "Automatyczna Aktualizacja",
-        "HELP_AUTO_UPDATE": "Włącz automatyczną aktualizację. Funkcja zadziała tylko wtedy, gdy włączony jest harmonogram ponownego uruchamiania.",
-        "REBOOT_SCHEDULE": "Harmonogram Ponownego Uruchomienia",
-        "HELP_REBOOT_SCHEDULE": "Kiedy urządzenie {{.constants.GLOBAL_PROD_NAME}} ma uruchamiać się ponownie?",
-        "REBOOT_TIME": "Godzina Ponownego Uruchomienia:",
-        "HELP_REBOOT_TIME": "O której godzinie {{.constants.GLOBAL_PROD_NAME}} ma uruchomić się ponownie?",
         "WEB_AUTH": "Hasło Administratora",
         "HELP_WEB_AUTH": "Włącz logowanie za pomocą hasła do {{.constants.GLOBAL_PROD_NAME}} GUI.",
         "WEB_PASSWORD": "Hasło",
@@ -207,7 +202,6 @@
         "TABLE_HOST_ME": "JA"
     },
     "DOWN": {
-        "LINE_1": "Twoje urządzenie uruchamia się ponownie. Zanim strona internetowa będzie ponownie dostępna, może minąć około minuty.",
         "LINE_2": "Strona zostanie automatycznie odświeżona, gdy urządzenie będzie ponownie dostępne.",
         "BUTTON_RELOAD": "Odśwież"
     },
@@ -224,7 +218,6 @@
         "INITIALISING": "Twoje urządzenie uruchamia się...",
         "WAIT": "Za chwilę wszystko będzie gotowe, więc prosimy o cierpliwość...",
         "WRAPPING_UP_1": "Trwa instalacja... Proszę jej nie przerywać.",
-        "WRAPPING_UP_2": "Może to zająć jeszcze kilka minut, ale już prawie jesteśmy na miejscu. Na tym etapie urządzenie może kilka razy uruchomić się ponownie.",
         "DONATIONS": "Darowizny",
         "DONATE_1": "Mam nadzieję, że korzystanie z tego produktu sprawi Ci przyjemność.",
         "DONATE_2": "są mile widziane!"

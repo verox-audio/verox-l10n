@@ -73,6 +73,11 @@ The following (sub)keys are missing:
 |           | REMOTE          | CONTROLS_ROON                       | missing |
 |           | REMOTE          | EXTENSION_HINT                      | missing |
 |           | REMOTE          | NO_SOURCE_CONTROL                   | missing |
+|           | ADVANCED        | HELP_AUTO_UPDATE                    | missing |
+|           | ADVANCED        | REBOOT_SCHEDULE                     | missing |
+|           | ADVANCED        | HELP_REBOOT_SCHEDULE                | missing |
+|           | ADVANCED        | REBOOT_TIME                         | missing |
+|           | ADVANCED        | HELP_REBOOT_TIME                    | missing |
 |           | ADVANCED        | REBOOT_WEEKDAY                      | missing |
 |           | ADVANCED        | HELP_REBOOT_WEEKDAY                 | missing |
 |           | ADVANCED        | REBOOT_MONTHDAY                     | missing |
@@ -122,6 +127,8 @@ The following (sub)keys are missing:
 |           | ADVANCED        | WEB_CURRENT_PASSWORD_TO_DISABLE     | missing |
 |           | ADVANCED        | WEB_CURRENT_PASSWORD_TO_CHANGE      | missing |
 |           | ADVANCED        | WEB_AUTH_OFF_REMOVES_TOKENS         | missing |
+|           | DOWN            | LINE_1                              | missing |
+|           | INIT            | WRAPPING_UP_2                       | missing |
 |           | WELCOME         | PASSWORD_TITLE                      | missing |
 |           | WELCOME         | PASSWORD_TEXT                       | missing |
 |           | WELCOME         | PASSWORD_PLACEHOLDER                | missing |
@@ -203,6 +210,11 @@ The following (sub)keys are missing:
 |           | REMOTE          | CONTROLS_ROON                       | missing |
 |           | REMOTE          | EXTENSION_HINT                      | missing |
 |           | REMOTE          | NO_SOURCE_CONTROL                   | missing |
+|           | ADVANCED        | HELP_AUTO_UPDATE                    | missing |
+|           | ADVANCED        | REBOOT_SCHEDULE                     | missing |
+|           | ADVANCED        | HELP_REBOOT_SCHEDULE                | missing |
+|           | ADVANCED        | REBOOT_TIME                         | missing |
+|           | ADVANCED        | HELP_REBOOT_TIME                    | missing |
 |           | ADVANCED        | REBOOT_WEEKDAY                      | missing |
 |           | ADVANCED        | HELP_REBOOT_WEEKDAY                 | missing |
 |           | ADVANCED        | REBOOT_MONTHDAY                     | missing |
@@ -252,6 +264,8 @@ The following (sub)keys are missing:
 |           | ADVANCED        | WEB_CURRENT_PASSWORD_TO_DISABLE     | missing |
 |           | ADVANCED        | WEB_CURRENT_PASSWORD_TO_CHANGE      | missing |
 |           | ADVANCED        | WEB_AUTH_OFF_REMOVES_TOKENS         | missing |
+|           | DOWN            | LINE_1                              | missing |
+|           | INIT            | WRAPPING_UP_2                       | missing |
 |           | WELCOME         | PASSWORD_TITLE                      | missing |
 |           | WELCOME         | PASSWORD_TEXT                       | missing |
 |           | WELCOME         | PASSWORD_PLACEHOLDER                | missing |
@@ -304,6 +318,11 @@ The following (sub)keys are missing:
 |           | REMOTE          | CONTROLS_DISPLAY                    | missing |
 |           | REMOTE          | CONTROLS_ROON                       | missing |
 |           | REMOTE          | NO_SOURCE_CONTROL                   | missing |
+|           | ADVANCED        | HELP_AUTO_UPDATE                    | missing |
+|           | ADVANCED        | REBOOT_SCHEDULE                     | missing |
+|           | ADVANCED        | HELP_REBOOT_SCHEDULE                | missing |
+|           | ADVANCED        | REBOOT_TIME                         | missing |
+|           | ADVANCED        | HELP_REBOOT_TIME                    | missing |
 |           | ADVANCED        | REBOOT_WEEKDAY                      | missing |
 |           | ADVANCED        | HELP_REBOOT_WEEKDAY                 | missing |
 |           | ADVANCED        | REBOOT_MONTHDAY                     | missing |
@@ -327,6 +346,8 @@ The following (sub)keys are missing:
 |           | ADVANCED        | REBOOT_CONFIRM_TEXT                 | missing |
 |           | ADVANCED        | SHUTDOWN_CONFIRM                    | missing |
 |           | ADVANCED        | SHUTDOWN_CONFIRM_TEXT               | missing |
+|           | DOWN            | LINE_1                              | missing |
+|           | INIT            | WRAPPING_UP_2                       | missing |
 |           | ALERTS          | NEEDS_REBOOT                        | missing |
 |           | ALERTS          | BUTTON_REBOOT                       | missing |
 |           | ALERTS          | NEEDS_CONFIGURE                     | missing |
@@ -405,6 +426,11 @@ The following (sub)keys are missing:
 |           | REMOTE          | CONTROLS_ROON                       | missing |
 |           | REMOTE          | EXTENSION_HINT                      | missing |
 |           | REMOTE          | NO_SOURCE_CONTROL                   | missing |
+|           | ADVANCED        | HELP_AUTO_UPDATE                    | missing |
+|           | ADVANCED        | REBOOT_SCHEDULE                     | missing |
+|           | ADVANCED        | HELP_REBOOT_SCHEDULE                | missing |
+|           | ADVANCED        | REBOOT_TIME                         | missing |
+|           | ADVANCED        | HELP_REBOOT_TIME                    | missing |
 |           | ADVANCED        | REBOOT_WEEKDAY                      | missing |
 |           | ADVANCED        | HELP_REBOOT_WEEKDAY                 | missing |
 |           | ADVANCED        | REBOOT_MONTHDAY                     | missing |
@@ -454,6 +480,8 @@ The following (sub)keys are missing:
 |           | ADVANCED        | WEB_CURRENT_PASSWORD_TO_DISABLE     | missing |
 |           | ADVANCED        | WEB_CURRENT_PASSWORD_TO_CHANGE      | missing |
 |           | ADVANCED        | WEB_AUTH_OFF_REMOVES_TOKENS         | missing |
+|           | DOWN            | LINE_1                              | missing |
+|           | INIT            | WRAPPING_UP_2                       | missing |
 |           | WELCOME         | PASSWORD_TITLE                      | missing |
 |           | WELCOME         | PASSWORD_TEXT                       | missing |
 |           | WELCOME         | PASSWORD_PLACEHOLDER                | missing |
@@ -506,6 +534,11 @@ The following (sub)keys are missing:
 |           | REMOTE          | CONTROLS_DISPLAY                    | missing |
 |           | REMOTE          | CONTROLS_ROON                       | missing |
 |           | REMOTE          | NO_SOURCE_CONTROL                   | missing |
+|           | ADVANCED        | HELP_AUTO_UPDATE                    | missing |
+|           | ADVANCED        | REBOOT_SCHEDULE                     | missing |
+|           | ADVANCED        | HELP_REBOOT_SCHEDULE                | missing |
+|           | ADVANCED        | REBOOT_TIME                         | missing |
+|           | ADVANCED        | HELP_REBOOT_TIME                    | missing |
 |           | ADVANCED        | REBOOT_WEEKDAY                      | missing |
 |           | ADVANCED        | HELP_REBOOT_WEEKDAY                 | missing |
 |           | ADVANCED        | REBOOT_MONTHDAY                     | missing |
@@ -529,6 +562,8 @@ The following (sub)keys are missing:
 |           | ADVANCED        | REBOOT_CONFIRM_TEXT                 | missing |
 |           | ADVANCED        | SHUTDOWN_CONFIRM                    | missing |
 |           | ADVANCED        | SHUTDOWN_CONFIRM_TEXT               | missing |
+|           | DOWN            | LINE_1                              | missing |
+|           | INIT            | WRAPPING_UP_2                       | missing |
 |           | ALERTS          | NEEDS_REBOOT                        | missing |
 |           | ALERTS          | BUTTON_REBOOT                       | missing |
 |           | ALERTS          | NEEDS_CONFIGURE                     | missing |
@@ -604,6 +639,11 @@ The following (sub)keys are missing:
 |           | REMOTE          | CONTROLS_ROON                       | missing |
 |           | REMOTE          | EXTENSION_HINT                      | missing |
 |           | REMOTE          | NO_SOURCE_CONTROL                   | missing |
+|           | ADVANCED        | HELP_AUTO_UPDATE                    | missing |
+|           | ADVANCED        | REBOOT_SCHEDULE                     | missing |
+|           | ADVANCED        | HELP_REBOOT_SCHEDULE                | missing |
+|           | ADVANCED        | REBOOT_TIME                         | missing |
+|           | ADVANCED        | HELP_REBOOT_TIME                    | missing |
 |           | ADVANCED        | REBOOT_WEEKDAY                      | missing |
 |           | ADVANCED        | HELP_REBOOT_WEEKDAY                 | missing |
 |           | ADVANCED        | REBOOT_MONTHDAY                     | missing |
@@ -653,6 +693,8 @@ The following (sub)keys are missing:
 |           | ADVANCED        | WEB_CURRENT_PASSWORD_TO_DISABLE     | missing |
 |           | ADVANCED        | WEB_CURRENT_PASSWORD_TO_CHANGE      | missing |
 |           | ADVANCED        | WEB_AUTH_OFF_REMOVES_TOKENS         | missing |
+|           | DOWN            | LINE_1                              | missing |
+|           | INIT            | WRAPPING_UP_2                       | missing |
 |           | WELCOME         | PASSWORD_TITLE                      | missing |
 |           | WELCOME         | PASSWORD_TEXT                       | missing |
 |           | WELCOME         | PASSWORD_PLACEHOLDER                | missing |
@@ -822,6 +864,11 @@ The following (sub)keys are missing:
 |           | REMOTE          | CONTROLS_ROON                       | missing |
 |           | REMOTE          | EXTENSION_HINT                      | missing |
 |           | REMOTE          | NO_SOURCE_CONTROL                   | missing |
+|           | ADVANCED        | HELP_AUTO_UPDATE                    | missing |
+|           | ADVANCED        | REBOOT_SCHEDULE                     | missing |
+|           | ADVANCED        | HELP_REBOOT_SCHEDULE                | missing |
+|           | ADVANCED        | REBOOT_TIME                         | missing |
+|           | ADVANCED        | HELP_REBOOT_TIME                    | missing |
 |           | ADVANCED        | REBOOT_WEEKDAY                      | missing |
 |           | ADVANCED        | HELP_REBOOT_WEEKDAY                 | missing |
 |           | ADVANCED        | REBOOT_MONTHDAY                     | missing |
@@ -871,7 +918,9 @@ The following (sub)keys are missing:
 |           | ADVANCED        | WEB_CURRENT_PASSWORD_TO_DISABLE     | missing |
 |           | ADVANCED        | WEB_CURRENT_PASSWORD_TO_CHANGE      | missing |
 |           | ADVANCED        | WEB_AUTH_OFF_REMOVES_TOKENS         | missing |
+|           | DOWN            | LINE_1                              | missing |
 |           | DONATE          | HEADER                              | missing |
+|           | INIT            | WRAPPING_UP_2                       | missing |
 |           | INIT            | DONATIONS                           | missing |
 |           | WELCOME         | (whole section)                     | missing |
 |           | VEROX_MIGRATION | (whole section)                     | missing |
@@ -911,6 +960,11 @@ The following (sub)keys are missing:
 |           | DISPLAY         | HELP_SOURCE                         | missing |
 |           | REMOTE          | HELP_CONTROLS                       | missing |
 |           | REMOTE          | NO_SOURCE_CONTROL                   | missing |
+|           | ADVANCED        | HELP_AUTO_UPDATE                    | missing |
+|           | ADVANCED        | REBOOT_SCHEDULE                     | missing |
+|           | ADVANCED        | HELP_REBOOT_SCHEDULE                | missing |
+|           | ADVANCED        | REBOOT_TIME                         | missing |
+|           | ADVANCED        | HELP_REBOOT_TIME                    | missing |
 |           | ADVANCED        | REBOOT_WEEKDAY                      | missing |
 |           | ADVANCED        | HELP_REBOOT_WEEKDAY                 | missing |
 |           | ADVANCED        | REBOOT_MONTHDAY                     | missing |
@@ -934,6 +988,8 @@ The following (sub)keys are missing:
 |           | ADVANCED        | REBOOT_CONFIRM_TEXT                 | missing |
 |           | ADVANCED        | SHUTDOWN_CONFIRM                    | missing |
 |           | ADVANCED        | SHUTDOWN_CONFIRM_TEXT               | missing |
+|           | DOWN            | LINE_1                              | missing |
+|           | INIT            | WRAPPING_UP_2                       | missing |
 |           | ALERTS          | NEEDS_REBOOT                        | missing |
 |           | ALERTS          | BUTTON_REBOOT                       | missing |
 |           | ALERTS          | NEEDS_CONFIGURE                     | missing |

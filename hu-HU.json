@@ -126,11 +126,6 @@
         "UPDATE_CHANNEL": "Frissítési csatorna",
         "HELP_UPDATE_CHANNEL": "A {{.constants.GLOBAL_PROD_NAME}} által a frissítésekhez használt csatorna. Normál esetben a „Stable” beállítás ajánlott.",
         "AUTO_UPDATE": "Automatikus frissítés",
-        "HELP_AUTO_UPDATE": "Engedélyezi az automatikus frissítést. Ez csak akkor működik, ha az újraindítás ütemezése engedélyezve van.",
-        "REBOOT_SCHEDULE": "Újraindítás ütemezése",
-        "HELP_REBOOT_SCHEDULE": "Adja meg, mikor induljon újra a {{.constants.GLOBAL_PROD_NAME}}.",
-        "REBOOT_TIME": "Újraindítás időpontja",
-        "HELP_REBOOT_TIME": "Adja meg, mikor induljon újra a {{.constants.GLOBAL_PROD_NAME}}.",
         "WEB_AUTH": "Webes hitelesítés",
         "HELP_WEB_AUTH": "Hitelesítés engedélyezése a {{.constants.GLOBAL_PROD_NAME}} webes felületén.",
         "WEB_PASSWORD": "Webes jelszó",
@@ -198,7 +193,6 @@
         "TABLE_HOST_ME": "EZ AZ ESZKÖZ"
     },
     "DOWN": {
-        "LINE_1": "Az eszköz újraindul. Körülbelül egy perc múlva a webes felület ismét elérhető lesz.",
         "LINE_2": "Ez az oldal automatikusan frissül, amikor az eszköz ismét elérhető.",
         "BUTTON_RELOAD": "Újratöltés"
     },
@@ -215,7 +209,6 @@
         "INITIALISING": "Az eszköz inicializálása folyamatban...",
         "WAIT": "Hamarosan használatra kész lesz, kérjük, legyen türelemmel...",
         "WRAPPING_UP_1": "A telepítés befejezése folyamatban... Kérjük, ne szakítsa meg.",
-        "WRAPPING_UP_2": "Ez még néhány percet igénybe vehet, de már majdnem kész. Ebben a lépésben az eszköz többször is újraindulhat.",
         "DONATIONS": "Adományokat",
         "DONATE_1": "Remélem, örömét leli a termék használatában.",
         "DONATE_2": "örömmel fogadok!"

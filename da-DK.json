@@ -97,11 +97,6 @@
         "UPDATE_CHANNEL": "Opdateringskanal",
         "HELP_UPDATE_CHANNEL": "Den kanal, {{.constants.GLOBAL_PROD_NAME}} bruger til sine opdateringer. Normalt bør den stå på 'Stable'.",
         "AUTO_UPDATE": "Automatisk opdatering",
-        "HELP_AUTO_UPDATE": "Aktivér automatisk opdatering. Dette virker kun, når genstartsplanen er aktiveret.",
-        "REBOOT_SCHEDULE": "Genstartsplan",
-        "HELP_REBOOT_SCHEDULE": "Hvornår skal {{.constants.GLOBAL_PROD_NAME}} genstarte?",
-        "REBOOT_TIME": "Genstartstidspunkt",
-        "HELP_REBOOT_TIME": "Hvornår skal {{.constants.GLOBAL_PROD_NAME}} genstarte?",
         "WEB_AUTH": "Webgodkendelse",
         "HELP_WEB_AUTH": "Aktivér godkendelse på {{.constants.GLOBAL_PROD_NAME}}' webside.",
         "WEB_PASSWORD": "Webadgangskode",
@@ -143,7 +138,6 @@
         "TABLE_HOST_ME": "DENNE ENHED"
     },
     "DOWN": {
-        "LINE_1": "Din enhed genstarter. Det tager cirka et minut, før websiden er tilgængelig igen.",
         "LINE_2": "Denne side opdateres automatisk, når enheden er oppe igen.",
         "BUTTON_RELOAD": "Genindlæs"
     },
@@ -160,7 +154,6 @@
         "INITIALISING": "Din enhed initialiseres...",
         "WAIT": "Den er klar om et øjeblik, så vær tålmodig...",
         "WRAPPING_UP_1": "Afslutter installationen... Undlad at afbryde.",
-        "WRAPPING_UP_2": "Dette kan tage et par minutter mere, men vi er der næsten. Under dette trin kan enheden genstarte et par gange.",
         "DONATIONS": "Donationer",
         "DONATE_1": "Jeg håber, du nyder dette produkt.",
         "DONATE_2": "er velkomne!"

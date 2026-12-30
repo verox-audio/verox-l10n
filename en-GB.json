@@ -126,11 +126,6 @@
         "UPDATE_CHANNEL": "Update Channel",
         "HELP_UPDATE_CHANNEL": "The channel {{.constants.GLOBAL_PROD_NAME}} uses for its updates. Normally this should be on 'Stable'.",
         "AUTO_UPDATE": "Auto Update",
-        "HELP_AUTO_UPDATE": "Enable Auto-Update. This will only work when Reboot Schedule is enabled.",
-        "REBOOT_SCHEDULE": "Reboot Schedule",
-        "HELP_REBOOT_SCHEDULE": "When do you want {{.constants.GLOBAL_PROD_NAME}} to reboot.",
-        "REBOOT_TIME": "Reboot Time",
-        "HELP_REBOOT_TIME": "When do you want {{.constants.GLOBAL_PROD_NAME}} to reboot.",
         "WEB_AUTH": "Web Authentication",
         "HELP_WEB_AUTH": "Enable authentication on {{.constants.GLOBAL_PROD_NAME}}'s webpage.",
         "WEB_PASSWORD": "Web Password",
@@ -198,7 +193,6 @@
         "TABLE_HOST_ME": "ME"
     },
     "DOWN": {
-        "LINE_1": "Your device is rebooting. This takes about a minute before the webpage is available again.",
         "LINE_2": "This page will automatically refresh when the device is up again.",
         "BUTTON_RELOAD": "Reload"
     },
@@ -215,7 +209,6 @@
         "INITIALISING": "Your device is initialising...",
         "WAIT": "It will be up and running in a moment, so please be patient...",
         "WRAPPING_UP_1": "Wrapping up installation... Please do not interrupt.",
-        "WRAPPING_UP_2": "This can take a few more minutes, but we are almost there. During this step the device might reboot a few times.",
         "DONATIONS": "Donations",
         "DONATE_1": "I hope you enjoy this product.",
         "DONATE_2": "are welcome!"

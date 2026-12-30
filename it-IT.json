@@ -100,11 +100,6 @@
         "UPDATE_CHANNEL": "Canale di aggiornamento",
         "HELP_UPDATE_CHANNEL": "Il canale che {{.constants.GLOBAL_PROD_NAME}} usa per i suoi aggiornamenti. Normalmente dovrebbe essere su 'Stable'.",
         "AUTO_UPDATE": "Aggiornamento automatico",
-        "HELP_AUTO_UPDATE": "Abilita l'aggiornamento automatico. Funziona solo se la pianificazione del riavvio è abilitata.",
-        "REBOOT_SCHEDULE": "Pianificazione riavvio",
-        "HELP_REBOOT_SCHEDULE": "Quando vuoi che {{.constants.GLOBAL_PROD_NAME}} si riavvii.",
-        "REBOOT_TIME": "Ora di riavvio",
-        "HELP_REBOOT_TIME": "A che ora vuoi che {{.constants.GLOBAL_PROD_NAME}} si riavvii.",
         "WEB_AUTH": "Autenticazione web",
         "HELP_WEB_AUTH": "Abilita l'autenticazione sulla pagina web di {{.constants.GLOBAL_PROD_NAME}}.",
         "WEB_PASSWORD": "Password web",
@@ -146,7 +141,6 @@
         "TABLE_HOST_ME": "QUESTO"
     },
     "DOWN": {
-        "LINE_1": "Il dispositivo si sta riavviando. Ci vorrà circa un minuto prima che la pagina web sia di nuovo disponibile.",
         "LINE_2": "Questa pagina si aggiornerà automaticamente quando il dispositivo sarà di nuovo attivo.",
         "BUTTON_RELOAD": "Ricarica"
     },
@@ -163,7 +157,6 @@
         "INITIALISING": "Il dispositivo si sta inizializzando...",
         "WAIT": "Sarà operativo tra poco. Attendi…",
         "WRAPPING_UP_1": "Completamento dell'installazione... Non interrompere.",
-        "WRAPPING_UP_2": "Potrebbero essere necessari ancora alcuni minuti, ma ci siamo quasi. Durante questa fase il dispositivo potrebbe riavviarsi alcune volte.",
         "DONATIONS": "Donazioni",
         "DONATE_1": "Spero che questo prodotto ti piaccia.",
         "DONATE_2": "sono benvenute!"

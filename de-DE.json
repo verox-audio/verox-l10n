@@ -97,11 +97,6 @@
     "UPDATE_CHANNEL": "Update-Kanal",
     "HELP_UPDATE_CHANNEL": "Der Kanal, den {{.constants.GLOBAL_PROD_NAME}} für seine Updates verwendet. Normalerweise sollte dieser auf 'Stable' stehen.",
     "AUTO_UPDATE": "Automatisches Update",
-    "HELP_AUTO_UPDATE": "Aktivieren Sie das automatische Update. Dies funktioniert nur, wenn der Neustartzeitplan aktiviert ist.",
-    "REBOOT_SCHEDULE": "Neustartplan",
-    "HELP_REBOOT_SCHEDULE": "Wann möchten Sie, dass {{.constants.GLOBAL_PROD_NAME}} neu startet?",
-    "REBOOT_TIME": "Neustartzeit",
-    "HELP_REBOOT_TIME": "Wann möchten Sie, dass {{.constants.GLOBAL_PROD_NAME}} neu startet?",
     "WEB_AUTH": "Web-Authentifizierung",
     "HELP_WEB_AUTH": "Aktivieren Sie die Authentifizierung auf der Webseite von {{.constants.GLOBAL_PROD_NAME}}.",
     "WEB_PASSWORD": "Web-Passwort",
@@ -143,7 +138,6 @@
     "TABLE_HOST_ME": "ICH"
   },
   "DOWN": {
-    "LINE_1": "Ihr Gerät wird neu gestartet. Dies dauert etwa eine Minute, bevor die Webseite wieder verfügbar ist.",
     "LINE_2": "Diese Seite wird automatisch aktualisiert, wenn das Gerät wieder online ist.",
     "BUTTON_RELOAD": "Neu Laden"
   },
@@ -160,7 +154,6 @@
     "INITIALISING": "Ihr Gerät wird initialisiert...",
     "WAIT": "Es wird in Kürze verfügbar sein, haben Sie noch ein wenig Geduld...",
     "WRAPPING_UP_1": "Die Installation wird fertiggestellt ... bitte nicht unterbrechen.",
-    "WRAPPING_UP_2": "Dies kann noch ein paar Minuten dauern, aber es ist bald soweit. Das Gerät kann dabei mehrmals rebooten.",
     "DONATIONS": "Spenden",
     "DONATE_1": "Ich hoffe Sie schätzen dieses Produkt.",
     "DONATE_2": "sind willkommen!"

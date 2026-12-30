@@ -97,11 +97,6 @@
         "UPDATE_CHANNEL": "Canal de mise à jour ",
         "HELP_UPDATE_CHANNEL": "Le canal que {{.constants.GLOBAL_PROD_NAME}} utilise pour ses mises à jour. Normalement ce devrait être 'Stable'.",
         "AUTO_UPDATE": "Mises à jour automatiques ",
-        "HELP_AUTO_UPDATE": "Active les mises à jour automatiques. Ceci ne fonctionnera que quand si les redémarrages périodiques sont activés un peu plus bas.",
-        "REBOOT_SCHEDULE": "Période des redémarrages ",
-        "HELP_REBOOT_SCHEDULE": "Période souhaitée pour les redémarrages de {{.constants.GLOBAL_PROD_NAME}}.",
-        "REBOOT_TIME": "Heure du redémarrage ",
-        "HELP_REBOOT_TIME": "Heure à laquelle vous voulez que {{.constants.GLOBAL_PROD_NAME}} redémarre.",
         "WEB_AUTH": "Authentification Web ",
         "HELP_WEB_AUTH": "Active l'authentification sur la page web de {{.constants.GLOBAL_PROD_NAME}}.",
         "WEB_PASSWORD": "Mot de passe Web ",
@@ -143,7 +138,6 @@
         "TABLE_HOST_ME": "ME"
     },
     "DOWN": {
-        "LINE_1": "Votre périphérique redémarre. Cela prendra environ une minute avant que la page web ne redevienne disponible.",
         "LINE_2": "Cette page se rafraîchira automatiquement quand le {{.constants.GLOBAL_PROD_NAME}} sera de nouveau opérationnel.",
         "BUTTON_RELOAD": "Rafraîchir"
     },
@@ -160,7 +154,6 @@
         "INITIALISING": "Votre périphérique est en cours d'initialisation...",
         "WAIT": "Il sera prêt dans un petit moment, soyez patient SVP...",
         "WRAPPING_UP_1": "Finalisation de l'installation... Merci de ne pas l'interrompre.",
-        "WRAPPING_UP_2": "Ceci peut prendre encore quelques minutes, mais rassurez-vous on y est presque... Pendant cette étape l'appareil pourra redémarrer à plusieurs reprises, c'est normal !",
         "DONATIONS": "Les dons sont les bienvenus",  
         "DONATE_1": "J'espère que ce produit vous plaira.",
         "DONATE_2": ", merci d'avance!."

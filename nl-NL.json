@@ -94,11 +94,6 @@
         "UPDATE_CHANNEL": "Bijwerk Kanaal",
         "HELP_UPDATE_CHANNEL": "Het kanaal dat {{.constants.GLOBAL_PROD_NAME}} gebruikt voor zijn updates. Normaal gesproken moet dit op ‘Stabiel’ staan.",
         "AUTO_UPDATE": "Automatisch Bijwerken",
-        "HELP_AUTO_UPDATE": "Schakel Automatisch bijwerken in. Dit werkt alleen als Reboot Schedule is ingeschakeld.",
-        "REBOOT_SCHEDULE": "Herstartperiode",
-        "HELP_REBOOT_SCHEDULE": "Wanneer wilt u dat {{.constants.GLOBAL_PROD_NAME}} opnieuw opstart?",
-        "REBOOT_TIME": "Herstarttijd",
-        "HELP_REBOOT_TIME": "Wanneer wilt u dat {{.constants.GLOBAL_PROD_NAME}} opnieuw opstart?",
         "WEB_AUTH": "Web Authenticatie",
         "HELP_WEB_AUTH": "Schakel authenticatie in voor de webpagina van {{.constants. GLOBAL_PROD_NAME}}.",
         "WEB_PASSWORD": "Web Wachtwoord",
@@ -140,7 +135,6 @@
         "TABLE_HOST_ME": "IKZELF"
     },
     "DOWN": {
-        "LINE_1": "Uw apparaat wordt opnieuw opgestart. Het duurt ongeveer een minuut voordat de webpagina weer beschikbaar is.",
         "LINE_2": "Deze pagina wordt automatisch vernieuwd wanneer het apparaat weer beschikbaar is.",
         "BUTTON_RELOAD": "Opnieuw laden"
     },
@@ -156,7 +150,6 @@
         "INITIALISING": "Uw apparaat wordt geïnitialiseerd...",
         "WAIT": "Het is zo klaar, dus even geduld a.u.b....",
         "WRAPPING_UP_1": "Installatie wordt afgerond... Gelieve niet te onderbreken.",
-        "WRAPPING_UP_2": "Dit kan nog enkele minuten duren, maar we zijn er bijna. Tijdens deze stap kan het apparaat een paar keer opnieuw opstarten.",
         "DONATE_1": "Ik hoop dat u veel plezier beleeft aan dit product.",
         "DONATE_2": "zijn welkom!"
     },
