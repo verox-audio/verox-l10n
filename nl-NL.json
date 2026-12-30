@@ -135,7 +135,6 @@
         "TABLE_HOST_ME": "IKZELF"
     },
     "DOWN": {
-        "LINE_2": "Deze pagina wordt automatisch vernieuwd wanneer het apparaat weer beschikbaar is.",
         "BUTTON_RELOAD": "Opnieuw laden"
     },
     "DONATE": {
@@ -146,17 +145,7 @@
         "BUTTON_HOME": "TERUG NAAR STARTSCHERM"
     },
     "INIT": {
-        "WELCOME": "Welkom bij {{.constants.GLOBAL_PROD_NAME}}!",
-        "INITIALISING": "Uw apparaat wordt geïnitialiseerd...",
-        "WAIT": "Het is zo klaar, dus even geduld a.u.b....",
-        "WRAPPING_UP_1": "Installatie wordt afgerond... Gelieve niet te onderbreken.",
         "DONATE_1": "Ik hoop dat u veel plezier beleeft aan dit product.",
         "DONATE_2": "zijn welkom!"
-    },
-    "UPDATE": {
-        "IN_PROGRESS": "Update bezig...",
-        "WAIT_1": "Uw {{.constants.GLOBAL_PROD_NAME}} wordt bijgewerkt naar",
-        "WAIT_2": "Dit kan even duren....",
-        "DONT_INTERRUPT": "Gelieve niet te onderbreken of uit te schakelen."
     }
 }

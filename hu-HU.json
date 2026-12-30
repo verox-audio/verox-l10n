@@ -193,7 +193,6 @@
         "TABLE_HOST_ME": "EZ AZ ESZKÖZ"
     },
     "DOWN": {
-        "LINE_2": "Ez az oldal automatikusan frissül, amikor az eszköz ismét elérhető.",
         "BUTTON_RELOAD": "Újratöltés"
     },
     "DONATE": {
@@ -205,19 +204,9 @@
         "BUTTON_HOME": "KEZDŐLAP"
     },
     "INIT": {
-        "WELCOME": "Üdvözöljük a {{.constants.GLOBAL_PROD_NAME}} rendszerben!",
-        "INITIALISING": "Az eszköz inicializálása folyamatban...",
-        "WAIT": "Hamarosan használatra kész lesz, kérjük, legyen türelemmel...",
-        "WRAPPING_UP_1": "A telepítés befejezése folyamatban... Kérjük, ne szakítsa meg.",
         "DONATIONS": "Adományokat",
         "DONATE_1": "Remélem, örömét leli a termék használatában.",
         "DONATE_2": "örömmel fogadok!"
-    },
-    "UPDATE": {
-        "IN_PROGRESS": "Frissítés folyamatban...",
-        "WAIT_1": "A {{.constants.GLOBAL_PROD_NAME}} frissítése erre a verzióra:",
-        "WAIT_2": "Ez eltarthat egy ideig...",
-        "DONT_INTERRUPT": "Kérjük, ne szakítsa meg a folyamatot, és ne kapcsolja ki az eszközt."
     },
     "WELCOME": {
         "WELCOME_TO": "Üdvözli a",
@@ -234,13 +223,6 @@
         "BUTTON_NOT_NOW": "Most nem",
         "PASSWORD_ERROR_SHORT": "A jelszónak legalább 8 karakterből kell állnia.",
         "PASSWORD_ERROR_FAILED": "A jelszó mentése sikertelen."
-    },
-    "VEROX_MIGRATION": {
-        "TITLE": "A RoPieee mostantól Verox!",
-        "BODY_1": "Ez az eszköz most frissült a legújabb kiadásra, és a frissítés részeként a RoPieee neve Veroxra változott — ugyanaz a projekt, ugyanaz a csapat, új név.",
-        "BODY_2": "Semmi más nem változott: a konfiguráció, a zónák és a beállítások pontosan olyanok maradtak, ahogyan hagyta őket.",
-        "LEARN_MORE": "Kíváncsi az új név történetére?",
-        "LEARN_MORE_LINK": "Olvassa el itt"
     },
     "DISK_TOO_SMALL": {
         "TITLE": "Figyelmeztetés: túl kicsi lemez",
@@ -264,12 +246,6 @@
     },
     "CONFIGURE": {
         "IN_PROGRESS": "Az eszköz konfigurálása folyamatban... Kérjük, ne szakítsa meg!"
-    },
-    "FEEDBACK": {
-        "SENT": "A naplófájlokat elküldtük a {{.constants.GLOBAL_PROD_NAME}} csapatának ezzel az azonosítóval:",
-        "SENT_NOTE": "A probléma közösségi fórumon történő bejelentésekor adja meg ezt az azonosítót:",
-        "FAILED_TITLE": "A visszajelzés elküldése sikertelen!",
-        "FAILED_BODY": "Ezt okozhatja például az internetkapcsolat hiánya vagy egy tűzfal."
     },
     "LOGIN": {
         "TITLE": "Jelentkezzen be",

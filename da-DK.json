@@ -138,7 +138,6 @@
         "TABLE_HOST_ME": "DENNE ENHED"
     },
     "DOWN": {
-        "LINE_2": "Denne side opdateres automatisk, når enheden er oppe igen.",
         "BUTTON_RELOAD": "Genindlæs"
     },
     "DONATE": {
@@ -150,19 +149,9 @@
         "BUTTON_HOME": "GÅ TIL FORSIDEN"
     },
     "INIT": {
-        "WELCOME": "Velkommen til {{.constants.GLOBAL_PROD_NAME}}!",
-        "INITIALISING": "Din enhed initialiseres...",
-        "WAIT": "Den er klar om et øjeblik, så vær tålmodig...",
-        "WRAPPING_UP_1": "Afslutter installationen... Undlad at afbryde.",
         "DONATIONS": "Donationer",
         "DONATE_1": "Jeg håber, du nyder dette produkt.",
         "DONATE_2": "er velkomne!"
-    },
-    "UPDATE": {
-        "IN_PROGRESS": "Opdatering i gang...",
-        "WAIT_1": "Din {{.constants.GLOBAL_PROD_NAME}} bliver opdateret til",
-        "WAIT_2": "Det kan tage et stykke tid...",
-        "DONT_INTERRUPT": "Undlad at afbryde eller slukke den."
     },
     "WELCOME": {
         "WELCOME_TO": "Velkommen til",
@@ -172,12 +161,5 @@
         "FORUM_LINK": "fællesskabsforummet",
         "SUPPORT_3": "hvor du finder andre brugere, som gerne hjælper, hvis du har spørgsmål.",
         "REGARDS_TEXT": "Med venlig hilsen"
-    },
-    "VEROX_MIGRATION": {
-        "TITLE": "RoPieee er nu Verox!",
-        "BODY_1": "Denne enhed er lige blevet opdateret til den seneste udgave, og som en del af opdateringen er RoPieee blevet omdøbt til Verox — samme projekt, samme team, nyt navn.",
-        "BODY_2": "Intet andet er ændret: din konfiguration, dine zoner og dine indstillinger er, præcis som du efterlod dem.",
-        "LEARN_MORE": "Nysgerrig på historien bag det nye navn?",
-        "LEARN_MORE_LINK": "Læs den her"
     }
 }

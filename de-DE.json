@@ -138,7 +138,6 @@
     "TABLE_HOST_ME": "ICH"
   },
   "DOWN": {
-    "LINE_2": "Diese Seite wird automatisch aktualisiert, wenn das Gerät wieder online ist.",
     "BUTTON_RELOAD": "Neu Laden"
   },
   "DONATE": {
@@ -150,19 +149,9 @@
     "BUTTON_HOME": "ZUR STARTSEITE"
   },
   "INIT": {
-    "WELCOME": "Willkommen bei {{.constants.GLOBAL_PROD_NAME}}!",
-    "INITIALISING": "Ihr Gerät wird initialisiert...",
-    "WAIT": "Es wird in Kürze verfügbar sein, haben Sie noch ein wenig Geduld...",
-    "WRAPPING_UP_1": "Die Installation wird fertiggestellt ... bitte nicht unterbrechen.",
     "DONATIONS": "Spenden",
     "DONATE_1": "Ich hoffe Sie schätzen dieses Produkt.",
     "DONATE_2": "sind willkommen!"
-  },
-  "UPDATE": {
-    "IN_PROGRESS": "Aktualisierung läuft ...",
-    "WAIT_1": "Ihr {{.constants.GLOBAL_PROD_NAME}} Gerät wird aktualisiert auf",
-    "WAIT_2": "Dies kann ein wenig dauern...",
-    "DONT_INTERRUPT": "Bitte nicht unterbrechen und nicht ausschalten."
   },
   "WELCOME": {
     "WELCOME_TO": "Willkommen bei",
@@ -172,12 +161,5 @@
     "FORUM_LINK": "das Community-Forum",
     "SUPPORT_3": "hier finden Sie Antworten auf allgemeine Fragen, und andere Nutzer die Ihnen gerne helfen.",
     "REGARDS_TEXT": "Mit freundlichen Grüßen,"
-  },
-  "VEROX_MIGRATION": {
-    "TITLE": "RoPieee ist jetzt Verox!",
-    "BODY_1": "Das Gerät wurde auf den neuesten Stand gebracht - im Zuge dessen wurde RoPieee in Verox umbenannt - selbes Projekt, selbes Team, neuer Name.",
-    "BODY_2": "Ansonsten hat sich nichts geändert: die Konfiguration, Zonen, und Einstellungen sind gleich geblieben.",
-    "LEARN_MORE": "Kennen Sie schon die Geschichte hinter dem neuen Namen?",
-    "LEARN_MORE_LINK": "Lesen Sie hier"
   }
 }

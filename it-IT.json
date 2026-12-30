@@ -141,7 +141,6 @@
         "TABLE_HOST_ME": "QUESTO"
     },
     "DOWN": {
-        "LINE_2": "Questa pagina si aggiornerà automaticamente quando il dispositivo sarà di nuovo attivo.",
         "BUTTON_RELOAD": "Ricarica"
     },
     "DONATE": {
@@ -153,19 +152,9 @@
         "BUTTON_HOME": "VAI ALLA HOME"
     },
     "INIT": {
-        "WELCOME": "Benvenuto su {{.constants.GLOBAL_PROD_NAME}}!",
-        "INITIALISING": "Il dispositivo si sta inizializzando...",
-        "WAIT": "Sarà operativo tra poco. Attendi…",
-        "WRAPPING_UP_1": "Completamento dell'installazione... Non interrompere.",
         "DONATIONS": "Donazioni",
         "DONATE_1": "Spero che questo prodotto ti piaccia.",
         "DONATE_2": "sono benvenute!"
-    },
-    "UPDATE": {
-        "IN_PROGRESS": "Aggiornamento in corso...",
-        "WAIT_1": "Il tuo {{.constants.GLOBAL_PROD_NAME}} si sta aggiornando alla versione",
-        "WAIT_2": "Potrebbe volerci un po'...",
-        "DONT_INTERRUPT": "Non interrompere e non spegnere."
     },
     "WELCOME": {
         "WELCOME_TO": "Benvenuto su",
@@ -175,13 +164,6 @@
         "FORUM_LINK": "forum della community",
         "SUPPORT_3": "dove troverai altri utenti disposti ad aiutarti in caso di domande.",
         "REGARDS_TEXT": "Buona musica,"
-    },
-    "VEROX_MIGRATION": {
-        "TITLE": "RoPieee è ora Verox!",
-        "BODY_1": "Questo dispositivo si è appena aggiornato all'ultima versione e, come parte dell'aggiornamento, RoPieee è stato rinominato Verox: stesso progetto, stesso team, nuovo nome.",
-        "BODY_2": "Nient'altro è cambiato: la configurazione, le zone e le impostazioni sono esattamente come le avevi lasciate.",
-        "LEARN_MORE": "Curioso di scoprire la storia dietro il nuovo nome?",
-        "LEARN_MORE_LINK": "Leggila qui"
     },
     "DISK_TOO_SMALL": {
         "TITLE": "Attenzione: spazio insufficiente",
@@ -205,12 +187,6 @@
     },
     "CONFIGURE": {
         "IN_PROGRESS": "Il dispositivo è in fase di configurazione... Non interrompere!"
-    },
-    "FEEDBACK": {
-        "SENT": "I tuoi log sono stati inviati al team di {{.constants.GLOBAL_PROD_NAME}} con questo identificatore:",
-        "SENT_NOTE": "Indica questo identificatore quando scrivi del tuo problema sul",
-        "FAILED_TITLE": "Invio del feedback non riuscito!",
-        "FAILED_BODY": "Può essere causato, ad esempio, dalla mancanza di una connessione internet o da un firewall."
     },
     "LOGIN": {
         "TITLE": "Effettua l'accesso",

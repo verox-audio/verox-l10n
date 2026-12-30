@@ -138,7 +138,6 @@
         "TABLE_HOST_ME": "ME"
     },
     "DOWN": {
-        "LINE_2": "Cette page se rafraîchira automatiquement quand le {{.constants.GLOBAL_PROD_NAME}} sera de nouveau opérationnel.",
         "BUTTON_RELOAD": "Rafraîchir"
     },
     "DONATE": {
@@ -150,19 +149,9 @@
         "BUTTON_HOME": "Retour à la page de configuration"
     },
     "INIT": {
-        "WELCOME": "Bienvenue sur {{.constants.GLOBAL_PROD_NAME}}!",
-        "INITIALISING": "Votre périphérique est en cours d'initialisation...",
-        "WAIT": "Il sera prêt dans un petit moment, soyez patient SVP...",
-        "WRAPPING_UP_1": "Finalisation de l'installation... Merci de ne pas l'interrompre.",
         "DONATIONS": "Les dons sont les bienvenus",  
         "DONATE_1": "J'espère que ce produit vous plaira.",
         "DONATE_2": ", merci d'avance!."
-    },
-    "UPDATE": {
-        "IN_PROGRESS": "Mise à jour en cours...",
-        "WAIT_1": "Votre {{.constants.GLOBAL_PROD_NAME}} est en cours de mise à jour",
-        "WAIT_2": "Ça peut prendre un petit moment...",
-        "DONT_INTERRUPT": "Merci de ne pas l'interrompre ni d'éteindre l'appareil."
     },
     "WELCOME": {
         "WELCOME_TO": "Bienvenue sur",
@@ -172,12 +161,5 @@
         "FORUM_LINK": "forum de la communauté",
         "SUPPORT_3": "où vous trouverez d'autres utilisateurs enclins à vous assister si vous avez des questions.",
         "REGARDS_TEXT": "Bien à vous,"
-    },
-    "VEROX_MIGRATION": {
-        "TITLE": "RoPieee est maintenant Verox !",
-        "BODY_1": "Cet appareil a été mis à jour avec la dernière version, à cette occasion RoPieee devient Verox — même projet, même équipe, nouveau nom.",
-        "BODY_2": "Rien d'autre n'a changé : votre configuration, vos zones, vos réglages sont intacts.",
-        "LEARN_MORE": "Curieux de l'histoire derrière ce changement de nom ?",
-        "LEARN_MORE_LINK": "Lisez-la ici"
     }
 }

@@ -193,7 +193,6 @@
         "TABLE_HOST_ME": "ME"
     },
     "DOWN": {
-        "LINE_2": "This page will automatically refresh when the device is up again.",
         "BUTTON_RELOAD": "Reload"
     },
     "DONATE": {
@@ -205,19 +204,9 @@
         "BUTTON_HOME": "GO HOME"
     },
     "INIT": {
-        "WELCOME": "Welcome to {{.constants.GLOBAL_PROD_NAME}}!",
-        "INITIALISING": "Your device is initialising...",
-        "WAIT": "It will be up and running in a moment, so please be patient...",
-        "WRAPPING_UP_1": "Wrapping up installation... Please do not interrupt.",
         "DONATIONS": "Donations",
         "DONATE_1": "I hope you enjoy this product.",
         "DONATE_2": "are welcome!"
-    },
-    "UPDATE": {
-        "IN_PROGRESS": "Updating...",
-        "WAIT_1": "Your {{.constants.GLOBAL_PROD_NAME}} is being updated to",
-        "WAIT_2": "This can take a while.",
-        "DONT_INTERRUPT": "Please do not interrupt or turn it off."
     },
     "WELCOME": {
         "WELCOME_TO": "Welcome to",
@@ -234,13 +223,6 @@
         "BUTTON_NOT_NOW": "Not now",
         "PASSWORD_ERROR_SHORT": "The password needs at least 8 characters.",
         "PASSWORD_ERROR_FAILED": "The password could not be saved."
-    },
-    "VEROX_MIGRATION": {
-        "TITLE": "RoPieee is now Verox!",
-        "BODY_1": "This device just updated to the latest release, and as part of that update RoPieee has been renamed to Verox — same project, same team, new name.",
-        "BODY_2": "Nothing else has changed: your configuration, zones, and settings are exactly as you left them.",
-        "LEARN_MORE": "Curious about the story behind the new name?",
-        "LEARN_MORE_LINK": "Read it here"
     },
     "DISK_TOO_SMALL": {
         "TITLE": "Warning: disk too small",
@@ -264,12 +246,6 @@
     },
     "CONFIGURE": {
         "IN_PROGRESS": "Your device is being configured... Please do not interrupt!"
-    },
-    "FEEDBACK": {
-        "SENT": "Your logs have been sent to the {{.constants.GLOBAL_PROD_NAME}} team with this identifier:",
-        "SENT_NOTE": "Please mention this identifier when you post about your problem on the",
-        "FAILED_TITLE": "Sending feedback has failed!",
-        "FAILED_BODY": "This can be caused, for example, by having no internet connection or by a firewall."
     },
     "LOGIN": {
         "TITLE": "Please log in",

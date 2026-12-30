@@ -202,7 +202,6 @@
         "TABLE_HOST_ME": "JA"
     },
     "DOWN": {
-        "LINE_2": "Strona zostanie automatycznie odświeżona, gdy urządzenie będzie ponownie dostępne.",
         "BUTTON_RELOAD": "Odśwież"
     },
         "DONATE": {
@@ -214,19 +213,9 @@
         "BUTTON_HOME": "POWRÓT"
      },       
         "INIT": {
-        "WELCOME": "Witam w {{.constants.GLOBAL_PROD_NAME}}!",
-        "INITIALISING": "Twoje urządzenie uruchamia się...",
-        "WAIT": "Za chwilę wszystko będzie gotowe, więc prosimy o cierpliwość...",
-        "WRAPPING_UP_1": "Trwa instalacja... Proszę jej nie przerywać.",
         "DONATIONS": "Darowizny",
         "DONATE_1": "Mam nadzieję, że korzystanie z tego produktu sprawi Ci przyjemność.",
         "DONATE_2": "są mile widziane!"
-    },
-    "UPDATE": {
-        "IN_PROGRESS": "Aktualizacja w toku...",
-        "WAIT_1": "Trwa aktualizacja {{.constants.GLOBAL_PROD_NAME}} do wersji",
-        "WAIT_2": "To może chwilę potrwać...",
-        "DONT_INTERRUPT": "Proszę nie przerywaj aktualizacji i nie wyłączaj urządzenia."
     },
     "WELCOME": {
         "WELCOME_TO": "Witam w",
@@ -243,13 +232,6 @@
         "BUTTON_NOT_NOW": "Nie teraz",
         "PASSWORD_ERROR_SHORT": "Hasło musi mieć co najmniej 8 znaków.",
         "PASSWORD_ERROR_FAILED": "Nie udało się zapisać hasła."
-    },
-    "VEROX_MIGRATION": {
-        "TITLE": "RoPieee nazywa się teraz Verox!",
-        "BODY_1": "Urządzenie zostało właśnie zaktualizowane do najnowszej wersji, a w ramach tej aktualizacji RoPieee zostało przemianowane na Verox — ten sam projekt, ten sam zespół, nowa nazwa.",
-        "BODY_2": "Nic się nie zmieniło: Twoja konfiguracja, strefy i inne ustawienia są dokładnie takie, jakie je zostawiłeś.",
-        "LEARN_MORE": "Czy ciekawi Cię historia nowej nazwy?",
-        "LEARN_MORE_LINK": "Przeczytaj tutaj"
     },
     "DISK_TOO_SMALL": {
         "TITLE": "Uwaga: Zbyt mała pojemność karty SD",
@@ -274,12 +256,6 @@
     "CONFIGURE": {
         "IN_PROGRESS": "Trwa konfigurowanie urządzenia… Proszę nie przerywać tego procesu!"
      },
-    "FEEDBACK": {
-        "SENT": "Logi zostały wysłane do zespołu {{.constants.GLOBAL_PROD_NAME}} z następującym identyfikatorem:",
-        "SENT_NOTE": "Podaj ten identyfikator, gdy opisujesz swój problem na",
-        "FAILED_TITLE": "Nie udało się wysłać opinii!",
-        "FAILED_BODY": "Przyczyną może być na przykład brak połączenia z internetem lub blokada zapory sieciowej."
-    },
     "LOGIN": {
         "TITLE": "Zaloguj się",
         "PASSWORD": "Hasło",
