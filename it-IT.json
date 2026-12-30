@@ -209,9 +209,7 @@
         "UPDATE_AVAILABLE": "Aggiornamento scaricato e disponibile per il dispositivo:",
         "BUTTON_INSTALL_UPDATE": "INSTALLA AGGIORNAMENTO",
         "UPDATE_INHIBITED": "Aggiornamento disponibile, ma inibito:",
-        "BUTTON_MORE_INFO": "ALTRE INFORMAZIONI",
-        "REBOOT_TITLE": "Riavvio",
-        "REBOOT_CONFIRM": "Sicuro di voler riavviare?"
+        "BUTTON_MORE_INFO": "ALTRE INFORMAZIONI"
     },
     "SAVED": {
         "TITLE": "Configurazione di {{.constants.GLOBAL_PROD_NAME}} salvata!",

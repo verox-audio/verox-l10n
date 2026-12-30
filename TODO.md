@@ -11,6 +11,7 @@ The following (sub)keys are missing:
 | **da-DK** | MENU            | INTEGRATIONS                        | missing |
 |           | GENERAL         | BUTTON_OK                           | missing |
 |           | GENERAL         | BUTTON_CANCEL                       | missing |
+|           | GENERAL         | BUTTON_RESTART                      | missing |
 |           | GENERAL         | BUTTON_HOME                         | missing |
 |           | GENERAL         | OFF                                 | missing |
 |           | GENERAL         | SHOW_PASSWORD                       | missing |
@@ -30,14 +31,12 @@ The following (sub)keys are missing:
 |           | AUDIO           | DAPM_30_MINUTES                     | missing |
 |           | AUDIO           | DAPM_1_HOUR                         | missing |
 |           | AUDIO           | NO_OUTPUT_TITLE                     | missing |
-|           | AUDIO           | NO_OUTPUT_TEXT_1                    | missing |
-|           | AUDIO           | NO_OUTPUT_TEXT_2                    | missing |
+|           | AUDIO           | NO_OUTPUT_TEXT                      | missing |
 |           | NETWORK         | ENABLING_INTERFACES                 | missing |
 |           | NETWORK         | DISABLING_INTERFACES                | missing |
 |           | NETWORK         | SCANNING                            | missing |
 |           | NETWORK         | WIFI_ERROR_TITLE                    | missing |
 |           | NETWORK         | WIFI_ERROR_TEXT                     | missing |
-|           | NETWORK         | WIFI_ERROR_CANNOT_CONFIGURE         | missing |
 |           | NETWORK         | METHOD_STATIC                       | missing |
 |           | NETWORK         | IP_ADDRESS                          | missing |
 |           | NETWORK         | HELP_IP_ADDRESS                     | missing |
@@ -90,11 +89,14 @@ The following (sub)keys are missing:
 |           | ADVANCED        | TOUCHSCREEN_TYPE                    | missing |
 |           | ADVANCED        | HELP_TOUCHSCREEN_TYPE               | missing |
 |           | ADVANCED        | WEB_AUTH_INFO                       | missing |
-|           | ADVANCED        | FEEDBACK_TITLE                      | missing |
 |           | ADVANCED        | FEEDBACK_SENDING                    | missing |
 |           | ADVANCED        | ROONBRIDGE_CONFIRM                  | missing |
+|           | ADVANCED        | ROONBRIDGE_CONFIRM_TITLE            | missing |
+|           | ADVANCED        | BUTTON_REINSTALL                    | missing |
 |           | ADVANCED        | REBOOT_CONFIRM                      | missing |
+|           | ADVANCED        | REBOOT_CONFIRM_TEXT                 | missing |
 |           | ADVANCED        | SHUTDOWN_CONFIRM                    | missing |
+|           | ADVANCED        | SHUTDOWN_CONFIRM_TEXT               | missing |
 |           | ADVANCED        | CHANNEL_STABLE                      | missing |
 |           | ADVANCED        | CHANNEL_BETA                        | missing |
 |           | ADVANCED        | CHANNEL_TEST                        | missing |
@@ -140,6 +142,7 @@ The following (sub)keys are missing:
 | **de-DE** | MENU            | INTEGRATIONS                        | missing |
 |           | GENERAL         | BUTTON_OK                           | missing |
 |           | GENERAL         | BUTTON_CANCEL                       | missing |
+|           | GENERAL         | BUTTON_RESTART                      | missing |
 |           | GENERAL         | BUTTON_HOME                         | missing |
 |           | GENERAL         | OFF                                 | missing |
 |           | GENERAL         | SHOW_PASSWORD                       | missing |
@@ -159,14 +162,12 @@ The following (sub)keys are missing:
 |           | AUDIO           | DAPM_30_MINUTES                     | missing |
 |           | AUDIO           | DAPM_1_HOUR                         | missing |
 |           | AUDIO           | NO_OUTPUT_TITLE                     | missing |
-|           | AUDIO           | NO_OUTPUT_TEXT_1                    | missing |
-|           | AUDIO           | NO_OUTPUT_TEXT_2                    | missing |
+|           | AUDIO           | NO_OUTPUT_TEXT                      | missing |
 |           | NETWORK         | ENABLING_INTERFACES                 | missing |
 |           | NETWORK         | DISABLING_INTERFACES                | missing |
 |           | NETWORK         | SCANNING                            | missing |
 |           | NETWORK         | WIFI_ERROR_TITLE                    | missing |
 |           | NETWORK         | WIFI_ERROR_TEXT                     | missing |
-|           | NETWORK         | WIFI_ERROR_CANNOT_CONFIGURE         | missing |
 |           | NETWORK         | METHOD_STATIC                       | missing |
 |           | NETWORK         | IP_ADDRESS                          | missing |
 |           | NETWORK         | HELP_IP_ADDRESS                     | missing |
@@ -219,11 +220,14 @@ The following (sub)keys are missing:
 |           | ADVANCED        | TOUCHSCREEN_TYPE                    | missing |
 |           | ADVANCED        | HELP_TOUCHSCREEN_TYPE               | missing |
 |           | ADVANCED        | WEB_AUTH_INFO                       | missing |
-|           | ADVANCED        | FEEDBACK_TITLE                      | missing |
 |           | ADVANCED        | FEEDBACK_SENDING                    | missing |
 |           | ADVANCED        | ROONBRIDGE_CONFIRM                  | missing |
+|           | ADVANCED        | ROONBRIDGE_CONFIRM_TITLE            | missing |
+|           | ADVANCED        | BUTTON_REINSTALL                    | missing |
 |           | ADVANCED        | REBOOT_CONFIRM                      | missing |
+|           | ADVANCED        | REBOOT_CONFIRM_TEXT                 | missing |
 |           | ADVANCED        | SHUTDOWN_CONFIRM                    | missing |
+|           | ADVANCED        | SHUTDOWN_CONFIRM_TEXT               | missing |
 |           | ADVANCED        | CHANNEL_STABLE                      | missing |
 |           | ADVANCED        | CHANNEL_BETA                        | missing |
 |           | ADVANCED        | CHANNEL_TEST                        | missing |
@@ -266,7 +270,8 @@ The following (sub)keys are missing:
 |           | LOGOUT          | (whole section)                     | missing |
 |           | SERVICES        | (whole section)                     | missing |
 |           | INTEGRATIONS    | (whole section)                     | missing |
-| **en-GB** | GENERAL         | SHOW_PASSWORD                       | missing |
+| **en-GB** | GENERAL         | BUTTON_RESTART                      | missing |
+|           | GENERAL         | SHOW_PASSWORD                       | missing |
 |           | GENERAL         | HIDE_PASSWORD                       | missing |
 |           | AUDIO           | DAPM                                | missing |
 |           | AUDIO           | STATUS_IN_USE                       | missing |
@@ -283,8 +288,12 @@ The following (sub)keys are missing:
 |           | AUDIO           | DAPM_30_MINUTES                     | missing |
 |           | AUDIO           | DAPM_1_HOUR                         | missing |
 |           | AUDIO           | NO_OUTPUT_TITLE                     | missing |
-|           | AUDIO           | NO_OUTPUT_TEXT_1                    | missing |
-|           | AUDIO           | NO_OUTPUT_TEXT_2                    | missing |
+|           | AUDIO           | NO_OUTPUT_TEXT                      | missing |
+|           | NETWORK         | ENABLING_INTERFACES                 | missing |
+|           | NETWORK         | DISABLING_INTERFACES                | missing |
+|           | NETWORK         | SCANNING                            | missing |
+|           | NETWORK         | WIFI_ERROR_TITLE                    | missing |
+|           | NETWORK         | WIFI_ERROR_TEXT                     | missing |
 |           | DISPLAY         | INTRO_TEXT                          | missing |
 |           | DISPLAY         | HELP_ROON_DEFAULT_ZONE              | missing |
 |           | DISPLAY         | SOURCE                              | missing |
@@ -311,12 +320,27 @@ The following (sub)keys are missing:
 |           | ADVANCED        | WEEKDAY_Sun                         | missing |
 |           | ADVANCED        | TOUCHSCREEN_TYPE                    | missing |
 |           | ADVANCED        | HELP_TOUCHSCREEN_TYPE               | missing |
+|           | ADVANCED        | WEB_AUTH_INFO                       | missing |
+|           | ADVANCED        | FEEDBACK_SENDING                    | missing |
+|           | ADVANCED        | ROONBRIDGE_CONFIRM                  | missing |
+|           | ADVANCED        | ROONBRIDGE_CONFIRM_TITLE            | missing |
+|           | ADVANCED        | BUTTON_REINSTALL                    | missing |
+|           | ADVANCED        | REBOOT_CONFIRM                      | missing |
+|           | ADVANCED        | REBOOT_CONFIRM_TEXT                 | missing |
+|           | ADVANCED        | SHUTDOWN_CONFIRM                    | missing |
+|           | ADVANCED        | SHUTDOWN_CONFIRM_TEXT               | missing |
 |           | SERVICES        | HELP_ENABLED_UPMPDCLI               | missing |
 |           | SERVICES        | HELP_ENABLED_SPINNER                | missing |
 |           | SERVICES        | HELP_MAX_SAMPLE_RATE_SPINNER        | missing |
+|           | SERVICES        | PLEX_CONNECTED_TITLE                | missing |
+|           | SERVICES        | PLEX_RUN_CONFIGURE                  | missing |
+|           | SERVICES        | UPNP_SCANNING                       | missing |
+|           | SERVICES        | PLEX_CONNECTED_ACCOUNT              | missing |
+|           | INTEGRATIONS    | REVOKE_TITLE                        | missing |
 | **fr-FR** | MENU            | INTEGRATIONS                        | missing |
 |           | GENERAL         | BUTTON_OK                           | missing |
 |           | GENERAL         | BUTTON_CANCEL                       | missing |
+|           | GENERAL         | BUTTON_RESTART                      | missing |
 |           | GENERAL         | BUTTON_HOME                         | missing |
 |           | GENERAL         | OFF                                 | missing |
 |           | GENERAL         | SHOW_PASSWORD                       | missing |
@@ -336,14 +360,12 @@ The following (sub)keys are missing:
 |           | AUDIO           | DAPM_30_MINUTES                     | missing |
 |           | AUDIO           | DAPM_1_HOUR                         | missing |
 |           | AUDIO           | NO_OUTPUT_TITLE                     | missing |
-|           | AUDIO           | NO_OUTPUT_TEXT_1                    | missing |
-|           | AUDIO           | NO_OUTPUT_TEXT_2                    | missing |
+|           | AUDIO           | NO_OUTPUT_TEXT                      | missing |
 |           | NETWORK         | ENABLING_INTERFACES                 | missing |
 |           | NETWORK         | DISABLING_INTERFACES                | missing |
 |           | NETWORK         | SCANNING                            | missing |
 |           | NETWORK         | WIFI_ERROR_TITLE                    | missing |
 |           | NETWORK         | WIFI_ERROR_TEXT                     | missing |
-|           | NETWORK         | WIFI_ERROR_CANNOT_CONFIGURE         | missing |
 |           | NETWORK         | METHOD_STATIC                       | missing |
 |           | NETWORK         | IP_ADDRESS                          | missing |
 |           | NETWORK         | HELP_IP_ADDRESS                     | missing |
@@ -396,11 +418,14 @@ The following (sub)keys are missing:
 |           | ADVANCED        | TOUCHSCREEN_TYPE                    | missing |
 |           | ADVANCED        | HELP_TOUCHSCREEN_TYPE               | missing |
 |           | ADVANCED        | WEB_AUTH_INFO                       | missing |
-|           | ADVANCED        | FEEDBACK_TITLE                      | missing |
 |           | ADVANCED        | FEEDBACK_SENDING                    | missing |
 |           | ADVANCED        | ROONBRIDGE_CONFIRM                  | missing |
+|           | ADVANCED        | ROONBRIDGE_CONFIRM_TITLE            | missing |
+|           | ADVANCED        | BUTTON_REINSTALL                    | missing |
 |           | ADVANCED        | REBOOT_CONFIRM                      | missing |
+|           | ADVANCED        | REBOOT_CONFIRM_TEXT                 | missing |
 |           | ADVANCED        | SHUTDOWN_CONFIRM                    | missing |
+|           | ADVANCED        | SHUTDOWN_CONFIRM_TEXT               | missing |
 |           | ADVANCED        | CHANNEL_STABLE                      | missing |
 |           | ADVANCED        | CHANNEL_BETA                        | missing |
 |           | ADVANCED        | CHANNEL_TEST                        | missing |
@@ -443,7 +468,8 @@ The following (sub)keys are missing:
 |           | LOGOUT          | (whole section)                     | missing |
 |           | SERVICES        | (whole section)                     | missing |
 |           | INTEGRATIONS    | (whole section)                     | missing |
-| **hu-HU** | GENERAL         | SHOW_PASSWORD                       | missing |
+| **hu-HU** | GENERAL         | BUTTON_RESTART                      | missing |
+|           | GENERAL         | SHOW_PASSWORD                       | missing |
 |           | GENERAL         | HIDE_PASSWORD                       | missing |
 |           | AUDIO           | DAPM                                | missing |
 |           | AUDIO           | STATUS_IN_USE                       | missing |
@@ -460,8 +486,12 @@ The following (sub)keys are missing:
 |           | AUDIO           | DAPM_30_MINUTES                     | missing |
 |           | AUDIO           | DAPM_1_HOUR                         | missing |
 |           | AUDIO           | NO_OUTPUT_TITLE                     | missing |
-|           | AUDIO           | NO_OUTPUT_TEXT_1                    | missing |
-|           | AUDIO           | NO_OUTPUT_TEXT_2                    | missing |
+|           | AUDIO           | NO_OUTPUT_TEXT                      | missing |
+|           | NETWORK         | ENABLING_INTERFACES                 | missing |
+|           | NETWORK         | DISABLING_INTERFACES                | missing |
+|           | NETWORK         | SCANNING                            | missing |
+|           | NETWORK         | WIFI_ERROR_TITLE                    | missing |
+|           | NETWORK         | WIFI_ERROR_TEXT                     | missing |
 |           | DISPLAY         | INTRO_TEXT                          | missing |
 |           | DISPLAY         | HELP_ROON_DEFAULT_ZONE              | missing |
 |           | DISPLAY         | SOURCE                              | missing |
@@ -488,10 +518,25 @@ The following (sub)keys are missing:
 |           | ADVANCED        | WEEKDAY_Sun                         | missing |
 |           | ADVANCED        | TOUCHSCREEN_TYPE                    | missing |
 |           | ADVANCED        | HELP_TOUCHSCREEN_TYPE               | missing |
+|           | ADVANCED        | WEB_AUTH_INFO                       | missing |
+|           | ADVANCED        | FEEDBACK_SENDING                    | missing |
+|           | ADVANCED        | ROONBRIDGE_CONFIRM                  | missing |
+|           | ADVANCED        | ROONBRIDGE_CONFIRM_TITLE            | missing |
+|           | ADVANCED        | BUTTON_REINSTALL                    | missing |
+|           | ADVANCED        | REBOOT_CONFIRM                      | missing |
+|           | ADVANCED        | REBOOT_CONFIRM_TEXT                 | missing |
+|           | ADVANCED        | SHUTDOWN_CONFIRM                    | missing |
+|           | ADVANCED        | SHUTDOWN_CONFIRM_TEXT               | missing |
 |           | SERVICES        | HELP_ENABLED_UPMPDCLI               | missing |
 |           | SERVICES        | HELP_ENABLED_SPINNER                | missing |
 |           | SERVICES        | HELP_MAX_SAMPLE_RATE_SPINNER        | missing |
+|           | SERVICES        | PLEX_CONNECTED_TITLE                | missing |
+|           | SERVICES        | PLEX_RUN_CONFIGURE                  | missing |
+|           | SERVICES        | UPNP_SCANNING                       | missing |
+|           | SERVICES        | PLEX_CONNECTED_ACCOUNT              | missing |
+|           | INTEGRATIONS    | REVOKE_TITLE                        | missing |
 | **it-IT** | MENU            | INTEGRATIONS                        | missing |
+|           | GENERAL         | BUTTON_RESTART                      | missing |
 |           | GENERAL         | OFF                                 | missing |
 |           | GENERAL         | SHOW_PASSWORD                       | missing |
 |           | GENERAL         | HIDE_PASSWORD                       | missing |
@@ -510,14 +555,12 @@ The following (sub)keys are missing:
 |           | AUDIO           | DAPM_30_MINUTES                     | missing |
 |           | AUDIO           | DAPM_1_HOUR                         | missing |
 |           | AUDIO           | NO_OUTPUT_TITLE                     | missing |
-|           | AUDIO           | NO_OUTPUT_TEXT_1                    | missing |
-|           | AUDIO           | NO_OUTPUT_TEXT_2                    | missing |
+|           | AUDIO           | NO_OUTPUT_TEXT                      | missing |
 |           | NETWORK         | ENABLING_INTERFACES                 | missing |
 |           | NETWORK         | DISABLING_INTERFACES                | missing |
 |           | NETWORK         | SCANNING                            | missing |
 |           | NETWORK         | WIFI_ERROR_TITLE                    | missing |
 |           | NETWORK         | WIFI_ERROR_TEXT                     | missing |
-|           | NETWORK         | WIFI_ERROR_CANNOT_CONFIGURE         | missing |
 |           | NETWORK         | METHOD_STATIC                       | missing |
 |           | NETWORK         | IP_ADDRESS                          | missing |
 |           | NETWORK         | HELP_IP_ADDRESS                     | missing |
@@ -570,11 +613,14 @@ The following (sub)keys are missing:
 |           | ADVANCED        | TOUCHSCREEN_TYPE                    | missing |
 |           | ADVANCED        | HELP_TOUCHSCREEN_TYPE               | missing |
 |           | ADVANCED        | WEB_AUTH_INFO                       | missing |
-|           | ADVANCED        | FEEDBACK_TITLE                      | missing |
 |           | ADVANCED        | FEEDBACK_SENDING                    | missing |
 |           | ADVANCED        | ROONBRIDGE_CONFIRM                  | missing |
+|           | ADVANCED        | ROONBRIDGE_CONFIRM_TITLE            | missing |
+|           | ADVANCED        | BUTTON_REINSTALL                    | missing |
 |           | ADVANCED        | REBOOT_CONFIRM                      | missing |
+|           | ADVANCED        | REBOOT_CONFIRM_TEXT                 | missing |
 |           | ADVANCED        | SHUTDOWN_CONFIRM                    | missing |
+|           | ADVANCED        | SHUTDOWN_CONFIRM_TEXT               | missing |
 |           | ADVANCED        | CHANNEL_STABLE                      | missing |
 |           | ADVANCED        | CHANNEL_BETA                        | missing |
 |           | ADVANCED        | CHANNEL_TEST                        | missing |
@@ -708,6 +754,7 @@ The following (sub)keys are missing:
 |           | GENERAL         | BUTTON_CONTINUE                     | missing |
 |           | GENERAL         | BUTTON_OK                           | missing |
 |           | GENERAL         | BUTTON_CANCEL                       | missing |
+|           | GENERAL         | BUTTON_RESTART                      | missing |
 |           | GENERAL         | BUTTON_HOME                         | missing |
 |           | GENERAL         | OFF                                 | missing |
 |           | GENERAL         | SHOW_PASSWORD                       | missing |
@@ -729,14 +776,12 @@ The following (sub)keys are missing:
 |           | AUDIO           | DAPM_30_MINUTES                     | missing |
 |           | AUDIO           | DAPM_1_HOUR                         | missing |
 |           | AUDIO           | NO_OUTPUT_TITLE                     | missing |
-|           | AUDIO           | NO_OUTPUT_TEXT_1                    | missing |
-|           | AUDIO           | NO_OUTPUT_TEXT_2                    | missing |
+|           | AUDIO           | NO_OUTPUT_TEXT                      | missing |
 |           | NETWORK         | ENABLING_INTERFACES                 | missing |
 |           | NETWORK         | DISABLING_INTERFACES                | missing |
 |           | NETWORK         | SCANNING                            | missing |
 |           | NETWORK         | WIFI_ERROR_TITLE                    | missing |
 |           | NETWORK         | WIFI_ERROR_TEXT                     | missing |
-|           | NETWORK         | WIFI_ERROR_CANNOT_CONFIGURE         | missing |
 |           | NETWORK         | METHOD_STATIC                       | missing |
 |           | NETWORK         | IP_ADDRESS                          | missing |
 |           | NETWORK         | HELP_IP_ADDRESS                     | missing |
@@ -789,11 +834,14 @@ The following (sub)keys are missing:
 |           | ADVANCED        | TOUCHSCREEN_TYPE                    | missing |
 |           | ADVANCED        | HELP_TOUCHSCREEN_TYPE               | missing |
 |           | ADVANCED        | WEB_AUTH_INFO                       | missing |
-|           | ADVANCED        | FEEDBACK_TITLE                      | missing |
 |           | ADVANCED        | FEEDBACK_SENDING                    | missing |
 |           | ADVANCED        | ROONBRIDGE_CONFIRM                  | missing |
+|           | ADVANCED        | ROONBRIDGE_CONFIRM_TITLE            | missing |
+|           | ADVANCED        | BUTTON_REINSTALL                    | missing |
 |           | ADVANCED        | REBOOT_CONFIRM                      | missing |
+|           | ADVANCED        | REBOOT_CONFIRM_TEXT                 | missing |
 |           | ADVANCED        | SHUTDOWN_CONFIRM                    | missing |
+|           | ADVANCED        | SHUTDOWN_CONFIRM_TEXT               | missing |
 |           | ADVANCED        | CHANNEL_STABLE                      | missing |
 |           | ADVANCED        | CHANNEL_BETA                        | missing |
 |           | ADVANCED        | CHANNEL_TEST                        | missing |
@@ -833,7 +881,8 @@ The following (sub)keys are missing:
 |           | LOGOUT          | (whole section)                     | missing |
 |           | SERVICES        | (whole section)                     | missing |
 |           | INTEGRATIONS    | (whole section)                     | missing |
-| **pl-PL** | AUDIO           | DAPM                                | missing |
+| **pl-PL** | GENERAL         | BUTTON_RESTART                      | missing |
+|           | AUDIO           | DAPM                                | missing |
 |           | AUDIO           | STATUS_IN_USE                       | missing |
 |           | AUDIO           | STATUS_IN_USE_BY                    | missing |
 |           | AUDIO           | STATUS_NOT_IN_USE                   | missing |
@@ -848,8 +897,12 @@ The following (sub)keys are missing:
 |           | AUDIO           | DAPM_30_MINUTES                     | missing |
 |           | AUDIO           | DAPM_1_HOUR                         | missing |
 |           | AUDIO           | NO_OUTPUT_TITLE                     | missing |
-|           | AUDIO           | NO_OUTPUT_TEXT_1                    | missing |
-|           | AUDIO           | NO_OUTPUT_TEXT_2                    | missing |
+|           | AUDIO           | NO_OUTPUT_TEXT                      | missing |
+|           | NETWORK         | ENABLING_INTERFACES                 | missing |
+|           | NETWORK         | DISABLING_INTERFACES                | missing |
+|           | NETWORK         | SCANNING                            | missing |
+|           | NETWORK         | WIFI_ERROR_TITLE                    | missing |
+|           | NETWORK         | WIFI_ERROR_TEXT                     | missing |
 |           | DISPLAY         | INTRO_TEXT                          | missing |
 |           | DISPLAY         | HELP_ROON_DEFAULT_ZONE              | missing |
 |           | DISPLAY         | HELP_SOURCE                         | missing |
@@ -869,4 +922,18 @@ The following (sub)keys are missing:
 |           | ADVANCED        | WEEKDAY_Sun                         | missing |
 |           | ADVANCED        | TOUCHSCREEN_TYPE                    | missing |
 |           | ADVANCED        | HELP_TOUCHSCREEN_TYPE               | missing |
+|           | ADVANCED        | WEB_AUTH_INFO                       | missing |
+|           | ADVANCED        | FEEDBACK_SENDING                    | missing |
+|           | ADVANCED        | ROONBRIDGE_CONFIRM                  | missing |
+|           | ADVANCED        | ROONBRIDGE_CONFIRM_TITLE            | missing |
+|           | ADVANCED        | BUTTON_REINSTALL                    | missing |
+|           | ADVANCED        | REBOOT_CONFIRM                      | missing |
+|           | ADVANCED        | REBOOT_CONFIRM_TEXT                 | missing |
+|           | ADVANCED        | SHUTDOWN_CONFIRM                    | missing |
+|           | ADVANCED        | SHUTDOWN_CONFIRM_TEXT               | missing |
 |           | SERVICES        | HELP_ENABLED_UPMPDCLI               | missing |
+|           | SERVICES        | PLEX_CONNECTED_TITLE                | missing |
+|           | SERVICES        | PLEX_RUN_CONFIGURE                  | missing |
+|           | SERVICES        | UPNP_SCANNING                       | missing |
+|           | SERVICES        | PLEX_CONNECTED_ACCOUNT              | missing |
+|           | INTEGRATIONS    | REVOKE_TITLE                        | missing |
