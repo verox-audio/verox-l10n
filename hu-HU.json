@@ -146,7 +146,6 @@
         "ALARM_CLOCK": "Ébresztőóra",
         "HELP_ALARM_CLOCK": "A TheAppgineer Alarm Clock Extension bővítményével ébresztés állítható be egy Roon-zónához.",
         "BUTTON_SHUTDOWN": "Leállítás",
-        "BUTTON_REBOOT": "Újraindítás",
         "BUTTON_ROONBRIDGE": "Roon Bridge újratelepítése",
         "BUTTON_FEEDBACK": "Visszajelzés küldése",
         "CHANNEL_STABLE": "Stable",
@@ -261,20 +260,11 @@
         "GUIDE_LINK": "telepítési útmutatót."
     },
     "ALERTS": {
-        "NEEDS_REBOOT": "A módosítások életbe léptetéséhez újra kell indítani az eszközt.",
-        "BUTTON_REBOOT": "ÚJRAINDÍTÁS",
-        "NEEDS_CONFIGURE": "A legutóbbi módosítások életbe léptetéséhez konfigurálni kell az eszközt.",
         "BUTTON_CONFIGURE": "KONFIGURÁLÁS",
         "UPDATE_AVAILABLE": "A frissítés letöltve és telepíthető az eszközre:",
         "BUTTON_INSTALL_UPDATE": "FRISSÍTÉS TELEPÍTÉSE",
         "UPDATE_INHIBITED": "Frissítés érhető el, de a telepítése blokkolva van:",
         "BUTTON_MORE_INFO": "TOVÁBBI INFORMÁCIÓ"
-    },
-    "SAVED": {
-        "TITLE": "{{.constants.GLOBAL_PROD_NAME}} – mentve!",
-        "SAVED": "A konfiguráció módosításai mentve.",
-        "RUN_CONFIGURE": "Az új konfiguráció aktiválásához futtassa a KONFIGURÁLÁS műveletet.",
-        "RUN_REBOOT": "Az új konfiguráció aktiválásához ÚJRAINDÍTÁS szükséges."
     },
     "FOOTER": {
         "DONATE": "Adományozás"
@@ -374,9 +364,6 @@
         "HELP_RENDERER_UDN": "Az UPnP renderer UDN-je (Unique Device Name).",
         "HELP_UPNPBRIDGE_VOLUME": "Engedélyezi a (digitális) hangerőszabályzást?",
         "HELP_MAX_SAMPLE_RATE_UPNPBRIDGE": "Az UPnP renderer maximális mintavételi frekvenciája.",
-        "SPOTIFY_ONLY_ONE": "Egyszerre csak egy Spotify-szolgáltatás lehet bekapcsolva.",
-        "NO_HW_MIXER_TITLE": "Nincs elérhető hardveres mixer",
-        "NO_HW_MIXER_1": "A kiválasztott kimeneti eszköz nem rendelkezik hardveres mixervezérléssel.",
         "INTRO": "Ez a rész több streaming szolgáltatás beállításait tartalmazza.",
         "ENABLED": "Engedélyezve",
         "OPENHOME_SUPPORT": "OpenHome-támogatás",
@@ -401,12 +388,7 @@
         "SOLOIST_API_KEY": "API-kulcs",
         "UPNP_RENDERER": "UPnP renderer",
         "RENDERER_UDN": "Renderer UDN",
-        "SPOTIFY_TURNED_OFF": "Kikapcsolva:",
-        "NO_HW_MIXER_2": "Ez azt jelenti, hogy vagy egyáltalán nincs szükség hangerőszabályzásra (például mert előerősítőt használ), vagy szoftveres hangerőszabályzás használható.",
-        "NO_HW_MIXER_3": "Ne feledje, hogy a szoftveres hangerőszabályzás messze nem ideális, különösen több streaming szolgáltatás használatakor.",
-        "NO_HW_MIXER_4": "A {{.constants.GLOBAL_PROD_NAME}} nem képes egységesen szabályozni a hangerőt a különböző szolgáltatások között.",
         "NOT_CONNECTED": "nincs csatlakoztatva",
-        "NO_HARDWARE_MIXER": "a hardveres mixer nem támogatott",
         "NAME_PLACEHOLDER": "Csak betűk és számok használhatók.",
         "BUTTON_SCAN": "KERESÉS",
         "UPNP_RENDERER_NONE": "NINCS"

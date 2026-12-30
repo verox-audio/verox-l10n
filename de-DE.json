@@ -116,7 +116,6 @@
     "ALARM_CLOCK": "Wecker",
     "HELP_ALARM_CLOCK": "Die Alarm Clock Extension von TheAppgineer ermöglicht es, einen Wecker für eine Roon-Zone zu setzen.",
     "BUTTON_SHUTDOWN": "Herunterfahren",
-    "BUTTON_REBOOT": "Neustart",
     "BUTTON_ROONBRIDGE": "Roon Bridge Neu Installieren",
     "BUTTON_FEEDBACK": "Feedback Senden"
   },

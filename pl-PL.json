@@ -155,7 +155,6 @@
         "ALARM_CLOCK": "Budzik",
         "HELP_ALARM_CLOCK": "Rozszerzenie TheAppgineer's Alarm Clock Extension umożliwia ustawienie alarmu dla danej strefy Roon.",
         "BUTTON_SHUTDOWN": "Wyłącz",
-        "BUTTON_REBOOT": "Zrestartuj",
         "BUTTON_ROONBRIDGE": "Zainstaluj ponownie Roon Bridge",
         "BUTTON_FEEDBACK": "Wyślij opinię",
         "CHANNEL_STABLE": "Stabilny",
@@ -270,20 +269,11 @@
         "GUIDE_LINK": "poradnikiem instalacji."
     },
     "ALERTS": {
-        "NEEDS_REBOOT": "Aby wszystkie zmiany zaczęły obowiązywać, uruchom urządzenie ponownie.",
-        "BUTTON_REBOOT": "URUCHOM PONOWNIE",
-        "NEEDS_CONFIGURE": "Aby ostatnie zmiany zaczęły obowiązywać, zastosuj konfigurację urządzenia.",
         "BUTTON_CONFIGURE": "ZASTOSUJ KONFIGURACJĘ",
         "UPDATE_AVAILABLE": "Pobrano aktualizację dostępną dla Twojego urządzenia:",
         "BUTTON_INSTALL_UPDATE": "ZAINSTALUJ AKTUALIZACJĘ",
         "UPDATE_INHIBITED": "Aktualizacja jest dostępna, ale jej instalacja została zablokowana:",
         "BUTTON_MORE_INFO": "WIĘCEJ INFORMACJI"
-    },
-    "SAVED": {
-        "TITLE": "{{.constants.GLOBAL_PROD_NAME}} — zapisano ustawienia!",
-        "SAVED": "Zmiany w konfiguracji zostały zapisane.",
-        "RUN_CONFIGURE": "Aby nowe ustawienia zaczęły obowiązywać, kliknij ZASTOSUJ KONFIGURACJĘ.",
-        "RUN_REBOOT": "Aby nowe ustawienia zaczęły obowiązywać, kliknij URUCHOM PONOWNIE."
     },
     "FOOTER": {
         "DONATE": "Wesprzyj projekt"
@@ -416,9 +406,6 @@
         "HELP_RENDERER_UDN": "UDN (unikatowa nazwa urządzenia) urządzenia odtwarzającego UPnP.",
         "HELP_UPNPBRIDGE_VOLUME": "Czy włączyć cyfrową regulację głośności?",
         "HELP_MAX_SAMPLE_RATE_UPNPBRIDGE": "Maksymalna częstotliwość próbkowania urządzenia odtwarzającego UPnP.",
-        "SPOTIFY_ONLY_ONE": "Jednocześnie może być włączona tylko jedna usługa Spotify.",
-        "NO_HW_MIXER_TITLE": "Brak sprzętowego miksera",
-        "NO_HW_MIXER_1": "Wybrane urządzenie wyjściowe nie obsługuje sprzętowej regulacji głośności.",
         "INTRO": "Ta sekcja zawiera ustawienia kilku usług strumieniowych.",
         "ENABLED": "Włączone",
         "OPENHOME_SUPPORT": "Obsługa OpenHome",
@@ -443,12 +430,7 @@
         "SOLOIST_API_KEY": "Klucz API",
         "UPNP_RENDERER": "Urządzenie odtwarzające UPnP",
         "RENDERER_UDN": "UDN urządzenia odtwarzającego",
-        "SPOTIFY_TURNED_OFF": "Wyłączono:",
-        "NO_HW_MIXER_2": "Oznacza to, że regulacja głośności nie jest potrzebna (np. gdy używasz przedwzmacniacza) albo można użyć regulacji programowej.",
-        "NO_HW_MIXER_3": "Pamiętaj, że programowa regulacja głośności nie jest rozwiązaniem idealnym, zwłaszcza podczas korzystania z wielu usług strumieniowych.",
-        "NO_HW_MIXER_4": "{{.constants.GLOBAL_PROD_NAME}} nie może wspólnie sterować głośnością tych różnych usług.",
         "NOT_CONNECTED": "nie połączono",
-        "NO_HARDWARE_MIXER": "brak obsługi sprzętowego miksera",
         "NAME_PLACEHOLDER": "Dozwolone są tylko litery i cyfry.",
         "BUTTON_SCAN": "SKANUJ",
         "UPNP_RENDERER_NONE": "BRAK"

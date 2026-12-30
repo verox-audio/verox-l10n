@@ -196,7 +196,6 @@
         "TOUCHSCREEN_TYPE": "Screen Type",
         "HELP_TOUCHSCREEN_TYPE": "Which type of screen is connected.",
         "BUTTON_SHUTDOWN": "Shut down",
-        "BUTTON_REBOOT": "Reboot",
         "BUTTON_ROONBRIDGE": "Reinstall Roon Bridge",
         "BUTTON_FEEDBACK": "Send Feedback",
         "WEB_AUTH_INFO": "Once this is active, you need the username admin and the given password to open these pages.",
@@ -320,20 +319,14 @@
         "GUIDE_LINK": "install guide."
     },
     "ALERTS": {
-        "NEEDS_REBOOT": "Your device requires a reboot for all changes to take effect.",
-        "BUTTON_REBOOT": "REBOOT",
-        "NEEDS_CONFIGURE": "Your device needs to be configured for the latest changes to take effect.",
+        "NEEDS_REBOOT": "Your changes are saved. Restart your device to start using them.",
+        "BUTTON_REBOOT": "RESTART",
+        "NEEDS_CONFIGURE": "Your changes are saved. Run Configure to start using them.",
         "BUTTON_CONFIGURE": "CONFIGURE",
         "UPDATE_AVAILABLE": "Update downloaded and available for your device:",
         "BUTTON_INSTALL_UPDATE": "INSTALL UPDATE",
         "UPDATE_INHIBITED": "Update available, but inhibited:",
         "BUTTON_MORE_INFO": "MORE INFO"
-    },
-    "SAVED": {
-        "TITLE": "{{.constants.GLOBAL_PROD_NAME}} Saved!",
-        "SAVED": "Your changes to the configuration are saved.",
-        "RUN_CONFIGURE": "To make this new configuration active you need to run CONFIGURE.",
-        "RUN_REBOOT": "To make this new configuration active you need to REBOOT."
     },
     "FOOTER": {
         "DONATE": "Donate"
@@ -394,6 +387,7 @@
         "VOLUME_NONE": "None",
         "VOLUME_SOFTWARE": "Software",
         "VOLUME_HARDWARE": "Hardware",
+        "NO_HARDWARE_VOLUME": "This output has no volume control of its own. Choose Software, or None if you set the volume on your amplifier.",
         "HELP_ENABLED_ROONBRIDGE": "Should Roon Bridge be enabled?",
         "HELP_ENABLED_UPMPDCLI": "Should UPnP be enabled?",
         "HELP_SERVICE_NAME": "Name of the service. Use '%h' for hostname reference.",
@@ -438,9 +432,6 @@
         "HELP_MAX_SAMPLE_RATE_UPNPBRIDGE": "The maximum sample rate of the UPnP Renderer.",
         "PLEX_CONNECTED_TITLE": "Plex connected",
         "PLEX_RUN_CONFIGURE": "Run Configure to start using it.",
-        "SPOTIFY_ONLY_ONE": "Only one Spotify service can be on at a time.",
-        "NO_HW_MIXER_TITLE": "No Hardware Mixer Available",
-        "NO_HW_MIXER_1": "The selected output device does not have hardware mixer control.",
         "UPNP_SCANNING": "Looking for UPnP renderers…",
         "INTRO": "This section contains settings for several streaming services.",
         "ENABLED": "Enabled",
@@ -467,12 +458,8 @@
         "UPNP_RENDERER": "UPnP Renderer",
         "RENDERER_UDN": "Renderer UDN",
         "PLEX_CONNECTED_ACCOUNT": "Account:",
-        "SPOTIFY_TURNED_OFF": "Turned off:",
-        "NO_HW_MIXER_2": "This means that you either don't need volume control at all (because you have a pre-amp for example), or you can use software volume control.",
-        "NO_HW_MIXER_3": "Keep in mind that software volume control is far from ideal; especially when using multiple streaming services.",
-        "NO_HW_MIXER_4": "{{.constants.GLOBAL_PROD_NAME}} is not able to control volume across these different services.",
+        "SPOTIFY_TURNED_OFF": "{name} is switched off, because only one Spotify service can be on at a time.",
         "NOT_CONNECTED": "not connected",
-        "NO_HARDWARE_MIXER": "hardware mixer not supported",
         "NAME_PLACEHOLDER": "Only letters and numbers are allowed.",
         "BUTTON_SCAN": "SCAN",
         "UPNP_RENDERER_NONE": "NONE"

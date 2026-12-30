@@ -116,7 +116,6 @@
         "ALARM_CLOCK": "Vækkeur",
         "HELP_ALARM_CLOCK": "TheAppgineers Alarm Clock Extension gør det muligt at indstille en alarm for en Roon-zone.",
         "BUTTON_SHUTDOWN": "Luk ned",
-        "BUTTON_REBOOT": "Genstart",
         "BUTTON_ROONBRIDGE": "Geninstallér Roon Bridge",
         "BUTTON_FEEDBACK": "Send feedback"
     },

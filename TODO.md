@@ -131,7 +131,6 @@ The following (sub)keys are missing:
 |           | WELCOME         | PASSWORD_ERROR_FAILED               | missing |
 |           | DISK_TOO_SMALL  | (whole section)                     | missing |
 |           | ALERTS          | (whole section)                     | missing |
-|           | SAVED           | (whole section)                     | missing |
 |           | FOOTER          | (whole section)                     | missing |
 |           | CONFIGURE       | (whole section)                     | missing |
 |           | FEEDBACK        | (whole section)                     | missing |
@@ -262,7 +261,6 @@ The following (sub)keys are missing:
 |           | WELCOME         | PASSWORD_ERROR_FAILED               | missing |
 |           | DISK_TOO_SMALL  | (whole section)                     | missing |
 |           | ALERTS          | (whole section)                     | missing |
-|           | SAVED           | (whole section)                     | missing |
 |           | FOOTER          | (whole section)                     | missing |
 |           | CONFIGURE       | (whole section)                     | missing |
 |           | FEEDBACK        | (whole section)                     | missing |
@@ -329,6 +327,10 @@ The following (sub)keys are missing:
 |           | ADVANCED        | REBOOT_CONFIRM_TEXT                 | missing |
 |           | ADVANCED        | SHUTDOWN_CONFIRM                    | missing |
 |           | ADVANCED        | SHUTDOWN_CONFIRM_TEXT               | missing |
+|           | ALERTS          | NEEDS_REBOOT                        | missing |
+|           | ALERTS          | BUTTON_REBOOT                       | missing |
+|           | ALERTS          | NEEDS_CONFIGURE                     | missing |
+|           | SERVICES        | NO_HARDWARE_VOLUME                  | missing |
 |           | SERVICES        | HELP_ENABLED_UPMPDCLI               | missing |
 |           | SERVICES        | HELP_ENABLED_SPINNER                | missing |
 |           | SERVICES        | HELP_MAX_SAMPLE_RATE_SPINNER        | missing |
@@ -336,6 +338,7 @@ The following (sub)keys are missing:
 |           | SERVICES        | PLEX_RUN_CONFIGURE                  | missing |
 |           | SERVICES        | UPNP_SCANNING                       | missing |
 |           | SERVICES        | PLEX_CONNECTED_ACCOUNT              | missing |
+|           | SERVICES        | SPOTIFY_TURNED_OFF                  | missing |
 |           | INTEGRATIONS    | REVOKE_TITLE                        | missing |
 | **fr-FR** | MENU            | INTEGRATIONS                        | missing |
 |           | GENERAL         | BUTTON_OK                           | missing |
@@ -460,7 +463,6 @@ The following (sub)keys are missing:
 |           | WELCOME         | PASSWORD_ERROR_FAILED               | missing |
 |           | DISK_TOO_SMALL  | (whole section)                     | missing |
 |           | ALERTS          | (whole section)                     | missing |
-|           | SAVED           | (whole section)                     | missing |
 |           | FOOTER          | (whole section)                     | missing |
 |           | CONFIGURE       | (whole section)                     | missing |
 |           | FEEDBACK        | (whole section)                     | missing |
@@ -527,6 +529,10 @@ The following (sub)keys are missing:
 |           | ADVANCED        | REBOOT_CONFIRM_TEXT                 | missing |
 |           | ADVANCED        | SHUTDOWN_CONFIRM                    | missing |
 |           | ADVANCED        | SHUTDOWN_CONFIRM_TEXT               | missing |
+|           | ALERTS          | NEEDS_REBOOT                        | missing |
+|           | ALERTS          | BUTTON_REBOOT                       | missing |
+|           | ALERTS          | NEEDS_CONFIGURE                     | missing |
+|           | SERVICES        | NO_HARDWARE_VOLUME                  | missing |
 |           | SERVICES        | HELP_ENABLED_UPMPDCLI               | missing |
 |           | SERVICES        | HELP_ENABLED_SPINNER                | missing |
 |           | SERVICES        | HELP_MAX_SAMPLE_RATE_SPINNER        | missing |
@@ -534,6 +540,7 @@ The following (sub)keys are missing:
 |           | SERVICES        | PLEX_RUN_CONFIGURE                  | missing |
 |           | SERVICES        | UPNP_SCANNING                       | missing |
 |           | SERVICES        | PLEX_CONNECTED_ACCOUNT              | missing |
+|           | SERVICES        | SPOTIFY_TURNED_OFF                  | missing |
 |           | INTEGRATIONS    | REVOKE_TITLE                        | missing |
 | **it-IT** | MENU            | INTEGRATIONS                        | missing |
 |           | GENERAL         | BUTTON_RESTART                      | missing |
@@ -653,6 +660,9 @@ The following (sub)keys are missing:
 |           | WELCOME         | BUTTON_NOT_NOW                      | missing |
 |           | WELCOME         | PASSWORD_ERROR_SHORT                | missing |
 |           | WELCOME         | PASSWORD_ERROR_FAILED               | missing |
+|           | ALERTS          | NEEDS_REBOOT                        | missing |
+|           | ALERTS          | BUTTON_REBOOT                       | missing |
+|           | ALERTS          | NEEDS_CONFIGURE                     | missing |
 |           | LOGIN           | TITLE_DEVICE                        | missing |
 |           | LOGIN           | SUBTITLE                            | missing |
 |           | LOGIN           | ERROR_PASSWORD_INCORRECT            | missing |
@@ -667,6 +677,7 @@ The following (sub)keys are missing:
 |           | SERVICES        | VOLUME_NONE                         | missing |
 |           | SERVICES        | VOLUME_SOFTWARE                     | missing |
 |           | SERVICES        | VOLUME_HARDWARE                     | missing |
+|           | SERVICES        | NO_HARDWARE_VOLUME                  | missing |
 |           | SERVICES        | HELP_ENABLED_ROONBRIDGE             | missing |
 |           | SERVICES        | HELP_ENABLED_UPMPDCLI               | missing |
 |           | SERVICES        | HELP_SERVICE_NAME                   | missing |
@@ -711,9 +722,6 @@ The following (sub)keys are missing:
 |           | SERVICES        | HELP_MAX_SAMPLE_RATE_UPNPBRIDGE     | missing |
 |           | SERVICES        | PLEX_CONNECTED_TITLE                | missing |
 |           | SERVICES        | PLEX_RUN_CONFIGURE                  | missing |
-|           | SERVICES        | SPOTIFY_ONLY_ONE                    | missing |
-|           | SERVICES        | NO_HW_MIXER_TITLE                   | missing |
-|           | SERVICES        | NO_HW_MIXER_1                       | missing |
 |           | SERVICES        | UPNP_SCANNING                       | missing |
 |           | SERVICES        | INTRO                               | missing |
 |           | SERVICES        | ENABLED                             | missing |
@@ -741,11 +749,7 @@ The following (sub)keys are missing:
 |           | SERVICES        | RENDERER_UDN                        | missing |
 |           | SERVICES        | PLEX_CONNECTED_ACCOUNT              | missing |
 |           | SERVICES        | SPOTIFY_TURNED_OFF                  | missing |
-|           | SERVICES        | NO_HW_MIXER_2                       | missing |
-|           | SERVICES        | NO_HW_MIXER_3                       | missing |
-|           | SERVICES        | NO_HW_MIXER_4                       | missing |
 |           | SERVICES        | NOT_CONNECTED                       | missing |
-|           | SERVICES        | NO_HARDWARE_MIXER                   | missing |
 |           | SERVICES        | NAME_PLACEHOLDER                    | missing |
 |           | SERVICES        | BUTTON_SCAN                         | missing |
 |           | SERVICES        | UPNP_RENDERER_NONE                  | missing |
@@ -873,7 +877,6 @@ The following (sub)keys are missing:
 |           | VEROX_MIGRATION | (whole section)                     | missing |
 |           | DISK_TOO_SMALL  | (whole section)                     | missing |
 |           | ALERTS          | (whole section)                     | missing |
-|           | SAVED           | (whole section)                     | missing |
 |           | FOOTER          | (whole section)                     | missing |
 |           | CONFIGURE       | (whole section)                     | missing |
 |           | FEEDBACK        | (whole section)                     | missing |
@@ -931,9 +934,14 @@ The following (sub)keys are missing:
 |           | ADVANCED        | REBOOT_CONFIRM_TEXT                 | missing |
 |           | ADVANCED        | SHUTDOWN_CONFIRM                    | missing |
 |           | ADVANCED        | SHUTDOWN_CONFIRM_TEXT               | missing |
+|           | ALERTS          | NEEDS_REBOOT                        | missing |
+|           | ALERTS          | BUTTON_REBOOT                       | missing |
+|           | ALERTS          | NEEDS_CONFIGURE                     | missing |
+|           | SERVICES        | NO_HARDWARE_VOLUME                  | missing |
 |           | SERVICES        | HELP_ENABLED_UPMPDCLI               | missing |
 |           | SERVICES        | PLEX_CONNECTED_TITLE                | missing |
 |           | SERVICES        | PLEX_RUN_CONFIGURE                  | missing |
 |           | SERVICES        | UPNP_SCANNING                       | missing |
 |           | SERVICES        | PLEX_CONNECTED_ACCOUNT              | missing |
+|           | SERVICES        | SPOTIFY_TURNED_OFF                  | missing |
 |           | INTEGRATIONS    | REVOKE_TITLE                        | missing |

@@ -146,7 +146,6 @@
         "ALARM_CLOCK": "Alarm Clock",
         "HELP_ALARM_CLOCK": "TheAppgineer's Alarm Clock Extension makes it possible to set an alarm for a Roon zone.",
         "BUTTON_SHUTDOWN": "Shutdown",
-        "BUTTON_REBOOT": "Reboot",
         "BUTTON_ROONBRIDGE": "Reinstall Roon Bridge",
         "BUTTON_FEEDBACK": "Send Feedback",
         "CHANNEL_STABLE": "Stable",
@@ -261,20 +260,11 @@
         "GUIDE_LINK": "install guide."
     },
     "ALERTS": {
-        "NEEDS_REBOOT": "Your device requires a reboot for all changes to take effect.",
-        "BUTTON_REBOOT": "REBOOT",
-        "NEEDS_CONFIGURE": "Your device needs to be configured for the latest changes to take effect.",
         "BUTTON_CONFIGURE": "CONFIGURE",
         "UPDATE_AVAILABLE": "Update downloaded and available for your device:",
         "BUTTON_INSTALL_UPDATE": "INSTALL UPDATE",
         "UPDATE_INHIBITED": "Update available, but inhibited:",
         "BUTTON_MORE_INFO": "MORE INFO"
-    },
-    "SAVED": {
-        "TITLE": "{{.constants.GLOBAL_PROD_NAME}} Saved!",
-        "SAVED": "Your changes to the configuration are saved.",
-        "RUN_CONFIGURE": "To make this new configuration active you need to run CONFIGURE.",
-        "RUN_REBOOT": "To make this new configuration active you need to REBOOT."
     },
     "FOOTER": {
         "DONATE": "Donate"
@@ -374,9 +364,6 @@
         "HELP_RENDERER_UDN": "UDN (Unique Device Name) of the UPnP Renderer.",
         "HELP_UPNPBRIDGE_VOLUME": "Should (digital) volume control be enabled?",
         "HELP_MAX_SAMPLE_RATE_UPNPBRIDGE": "The maximum sample rate of the UPnP Renderer.",
-        "SPOTIFY_ONLY_ONE": "Only one Spotify service can be on at a time.",
-        "NO_HW_MIXER_TITLE": "No Hardware Mixer Available",
-        "NO_HW_MIXER_1": "The selected output device does not have hardware mixer control.",
         "INTRO": "This section contains settings for several streaming services.",
         "ENABLED": "Enabled",
         "OPENHOME_SUPPORT": "OpenHome support",
@@ -401,12 +388,7 @@
         "SOLOIST_API_KEY": "API Key",
         "UPNP_RENDERER": "UPnP Renderer",
         "RENDERER_UDN": "Renderer UDN",
-        "SPOTIFY_TURNED_OFF": "Turned off:",
-        "NO_HW_MIXER_2": "This means that you either don't need volume control at all (because you have a pre-amp for example), or you can use software volume control.",
-        "NO_HW_MIXER_3": "Keep in mind that software volume control is far from ideal; especially when using multiple streaming services.",
-        "NO_HW_MIXER_4": "{{.constants.GLOBAL_PROD_NAME}} is not able to control volume across these different services.",
         "NOT_CONNECTED": "not connected",
-        "NO_HARDWARE_MIXER": "hardware mixer not supported",
         "NAME_PLACEHOLDER": "Only letters and numbers are allowed.",
         "BUTTON_SCAN": "SCAN",
         "UPNP_RENDERER_NONE": "NONE"

@@ -119,7 +119,6 @@
         "ALARM_CLOCK": "Sveglia",
         "HELP_ALARM_CLOCK": "L'Alarm Clock Extension di TheAppgineer permette di impostare una sveglia per una zona Roon.",
         "BUTTON_SHUTDOWN": "Spegni",
-        "BUTTON_REBOOT": "Riavvia",
         "BUTTON_ROONBRIDGE": "Reinstalla Roon Bridge",
         "BUTTON_FEEDBACK": "Invia feedback"
     },
@@ -202,20 +201,11 @@
         "GUIDE_LINK": "guida all'installazione."
     },
     "ALERTS": {
-        "NEEDS_REBOOT": "Il dispositivo richiede un riavvio perché tutte le modifiche abbiano effetto.",
-        "BUTTON_REBOOT": "RIAVVIA",
-        "NEEDS_CONFIGURE": "Il dispositivo deve essere configurato perché le ultime modifiche abbiano effetto.",
         "BUTTON_CONFIGURE": "CONFIGURA",
         "UPDATE_AVAILABLE": "Aggiornamento scaricato e disponibile per il dispositivo:",
         "BUTTON_INSTALL_UPDATE": "INSTALLA AGGIORNAMENTO",
         "UPDATE_INHIBITED": "Aggiornamento disponibile, ma inibito:",
         "BUTTON_MORE_INFO": "ALTRE INFORMAZIONI"
-    },
-    "SAVED": {
-        "TITLE": "Configurazione di {{.constants.GLOBAL_PROD_NAME}} salvata!",
-        "SAVED": "Le modifiche alla configurazione sono state salvate.",
-        "RUN_CONFIGURE": "Per rendere attiva questa nuova configurazione devi eseguire CONFIGURA.",
-        "RUN_REBOOT": "Per rendere attiva questa nuova configurazione devi eseguire RIAVVIA."
     },
     "FOOTER": {
         "DONATE": "Dona"

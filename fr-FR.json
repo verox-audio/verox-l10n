@@ -116,7 +116,6 @@
         "ALARM_CLOCK": "Alarme ",
         "HELP_ALARM_CLOCK": "L'extension réveil/alarme TheAppgineer's Alarm Clock Extension permet de configurer une alarme de réveil sur une zone Roon.",
         "BUTTON_SHUTDOWN": "Éteindre",
-        "BUTTON_REBOOT": "Redémarrer",
         "BUTTON_ROONBRIDGE": "Réinstaller Roon Bridge",
         "BUTTON_FEEDBACK": "Envoyer un retour"
     },
