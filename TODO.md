@@ -311,6 +311,7 @@ The following (sub)keys are missing:
 |           | ADVANCED        | WEEKDAY_Sun                         | missing |
 |           | ADVANCED        | TOUCHSCREEN_TYPE                    | missing |
 |           | ADVANCED        | HELP_TOUCHSCREEN_TYPE               | missing |
+|           | SERVICES        | HELP_ENABLED_UPMPDCLI               | missing |
 |           | SERVICES        | HELP_ENABLED_SPINNER                | missing |
 |           | SERVICES        | HELP_MAX_SAMPLE_RATE_SPINNER        | missing |
 | **fr-FR** | MENU            | INTEGRATIONS                        | missing |
@@ -487,6 +488,7 @@ The following (sub)keys are missing:
 |           | ADVANCED        | WEEKDAY_Sun                         | missing |
 |           | ADVANCED        | TOUCHSCREEN_TYPE                    | missing |
 |           | ADVANCED        | HELP_TOUCHSCREEN_TYPE               | missing |
+|           | SERVICES        | HELP_ENABLED_UPMPDCLI               | missing |
 |           | SERVICES        | HELP_ENABLED_SPINNER                | missing |
 |           | SERVICES        | HELP_MAX_SAMPLE_RATE_SPINNER        | missing |
 | **it-IT** | MENU            | INTEGRATIONS                        | missing |
@@ -867,3 +869,4 @@ The following (sub)keys are missing:
 |           | ADVANCED        | WEEKDAY_Sun                         | missing |
 |           | ADVANCED        | TOUCHSCREEN_TYPE                    | missing |
 |           | ADVANCED        | HELP_TOUCHSCREEN_TYPE               | missing |
+|           | SERVICES        | HELP_ENABLED_UPMPDCLI               | missing |

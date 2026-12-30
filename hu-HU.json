@@ -350,7 +350,6 @@
         "VOLUME_SOFTWARE": "Szoftveres",
         "VOLUME_HARDWARE": "Hardveres",
         "HELP_ENABLED_ROONBRIDGE": "Engedélyezi a Roon Bridge használatát?",
-        "HELP_ENABLED_UPMPDCLI": "Engedélyezi az UPnP/DLNA végpontot?",
         "HELP_SERVICE_NAME": "A szolgáltatás neve. A hostname hivatkozásához használja a(z) „%h” értéket.",
         "HELP_AUDIO_OUTPUT": "Melyik kimenetet használja?",
         "HELP_VOLUME_CONTROL": "Legyen hangerőszabályzás?",

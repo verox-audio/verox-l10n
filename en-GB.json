@@ -350,7 +350,6 @@
         "VOLUME_SOFTWARE": "Software",
         "VOLUME_HARDWARE": "Hardware",
         "HELP_ENABLED_ROONBRIDGE": "Should Roon Bridge be enabled?",
-        "HELP_ENABLED_UPMPDCLI": "Should UPnP/DLNA endpoint be enabled?",
         "HELP_SERVICE_NAME": "Name of the service. Use '%h' for hostname reference.",
         "HELP_AUDIO_OUTPUT": "Which output should be used?",
         "HELP_VOLUME_CONTROL": "Is there volume control?",

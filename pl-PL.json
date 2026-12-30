@@ -391,7 +391,6 @@
         "VOLUME_SOFTWARE": "Programowa",
         "VOLUME_HARDWARE": "Sprzętowa",
         "HELP_ENABLED_ROONBRIDGE": "Czy włączyć Roon Bridge?",
-        "HELP_ENABLED_UPMPDCLI": "Czy włączyć punkt końcowy UPnP/DLNA?",
         "HELP_SERVICE_NAME": "Nazwa usługi. Użyj „%h” jako odwołania do nazwy hosta.",
         "HELP_AUDIO_OUTPUT": "Którego wyjścia używać?",
         "HELP_VOLUME_CONTROL": "Czy dostępna jest regulacja głośności?",
