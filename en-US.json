@@ -268,7 +268,7 @@
     "DOWN": {
         "BUTTON_RELOAD": "Reload",
         "RESTARTING": "Restarting {name}",
-        "RESTARTING_TEXT": "This takes about a minute. The page comes back by itself.",
+        "RESTARTING_TEXT": "This takes about a minute.",
         "SLOW": "It takes longer than usual. You can try to open the page yourself.",
         "SHUTTING_DOWN": "{name} is shutting down",
         "SHUTTING_DOWN_TEXT": "This page comes back when you switch the device on again."
@@ -284,7 +284,7 @@
     "INIT": {
         "DONATIONS": "Donations",
         "STARTING": "Starting {name}",
-        "STARTING_TEXT": "It will be ready in a moment. The page comes back by itself.",
+        "STARTING_TEXT": "It will be ready in a moment.",
         "INSTALLING": "Finishing the installation",
         "INSTALLING_TEXT": "This can take a few more minutes, and the device might restart a few times. Please don't turn it off.",
         "DONATE_1": "I hope you enjoy this product.",
