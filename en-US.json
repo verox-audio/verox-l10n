@@ -89,6 +89,9 @@
         "ENABLING_INTERFACES": "Turning WiFi on…",
         "DISABLING_INTERFACES": "Turning WiFi off…",
         "SCANNING": "Looking for WiFi networks…",
+        "WIFI_ONLY_TITLE": "Turn WiFi off?",
+        "WIFI_ONLY_TEXT": "Your device has no wired connection, so WiFi is its only one. Without WiFi you can't reach it until you connect a network cable.",
+        "BUTTON_WIFI_OFF": "Turn off anyway",
         "WIFI_ERROR_TITLE": "WiFi can't be turned on",
         "WIFI_ERROR_TEXT": "Something went wrong while turning it on, so you can't set up WiFi now.",
         "METHOD_STATIC": "Static",
@@ -332,7 +335,8 @@
         "DONATE": "Donate"
     },
     "CONFIGURE": {
-        "IN_PROGRESS": "Your device is being configured... Please do not interrupt!"
+        "IN_PROGRESS": "Your device is being configured... Please do not interrupt!",
+        "NO_CONTACT": "No contact with your device. It may have another address now, or need a network cable."
     },
     "FEEDBACK": {
         "SENT": "Feedback sent",

@@ -35,6 +35,9 @@ The following (sub)keys are missing:
 |           | NETWORK        | ENABLING_INTERFACES                 | missing |
 |           | NETWORK        | DISABLING_INTERFACES                | missing |
 |           | NETWORK        | SCANNING                            | missing |
+|           | NETWORK        | WIFI_ONLY_TITLE                     | missing |
+|           | NETWORK        | WIFI_ONLY_TEXT                      | missing |
+|           | NETWORK        | BUTTON_WIFI_OFF                     | missing |
 |           | NETWORK        | WIFI_ERROR_TITLE                    | missing |
 |           | NETWORK        | WIFI_ERROR_TEXT                     | missing |
 |           | NETWORK        | METHOD_STATIC                       | missing |
@@ -181,6 +184,9 @@ The following (sub)keys are missing:
 |           | NETWORK        | ENABLING_INTERFACES                 | missing |
 |           | NETWORK        | DISABLING_INTERFACES                | missing |
 |           | NETWORK        | SCANNING                            | missing |
+|           | NETWORK        | WIFI_ONLY_TITLE                     | missing |
+|           | NETWORK        | WIFI_ONLY_TEXT                      | missing |
+|           | NETWORK        | BUTTON_WIFI_OFF                     | missing |
 |           | NETWORK        | WIFI_ERROR_TITLE                    | missing |
 |           | NETWORK        | WIFI_ERROR_TEXT                     | missing |
 |           | NETWORK        | METHOD_STATIC                       | missing |
@@ -322,6 +328,9 @@ The following (sub)keys are missing:
 |           | NETWORK        | ENABLING_INTERFACES                 | missing |
 |           | NETWORK        | DISABLING_INTERFACES                | missing |
 |           | NETWORK        | SCANNING                            | missing |
+|           | NETWORK        | WIFI_ONLY_TITLE                     | missing |
+|           | NETWORK        | WIFI_ONLY_TEXT                      | missing |
+|           | NETWORK        | BUTTON_WIFI_OFF                     | missing |
 |           | NETWORK        | WIFI_ERROR_TITLE                    | missing |
 |           | NETWORK        | WIFI_ERROR_TEXT                     | missing |
 |           | DISPLAY        | INTRO_TEXT                          | missing |
@@ -378,6 +387,7 @@ The following (sub)keys are missing:
 |           | ALERTS         | NEEDS_REBOOT                        | missing |
 |           | ALERTS         | BUTTON_REBOOT                       | missing |
 |           | ALERTS         | NEEDS_CONFIGURE                     | missing |
+|           | CONFIGURE      | NO_CONTACT                          | missing |
 |           | FEEDBACK       | (whole section)                     | missing |
 |           | SERVICES       | NO_HARDWARE_VOLUME                  | missing |
 |           | SERVICES       | HELP_ENABLED_UPMPDCLI               | missing |
@@ -416,6 +426,9 @@ The following (sub)keys are missing:
 |           | NETWORK        | ENABLING_INTERFACES                 | missing |
 |           | NETWORK        | DISABLING_INTERFACES                | missing |
 |           | NETWORK        | SCANNING                            | missing |
+|           | NETWORK        | WIFI_ONLY_TITLE                     | missing |
+|           | NETWORK        | WIFI_ONLY_TEXT                      | missing |
+|           | NETWORK        | BUTTON_WIFI_OFF                     | missing |
 |           | NETWORK        | WIFI_ERROR_TITLE                    | missing |
 |           | NETWORK        | WIFI_ERROR_TEXT                     | missing |
 |           | NETWORK        | METHOD_STATIC                       | missing |
@@ -557,6 +570,9 @@ The following (sub)keys are missing:
 |           | NETWORK        | ENABLING_INTERFACES                 | missing |
 |           | NETWORK        | DISABLING_INTERFACES                | missing |
 |           | NETWORK        | SCANNING                            | missing |
+|           | NETWORK        | WIFI_ONLY_TITLE                     | missing |
+|           | NETWORK        | WIFI_ONLY_TEXT                      | missing |
+|           | NETWORK        | BUTTON_WIFI_OFF                     | missing |
 |           | NETWORK        | WIFI_ERROR_TITLE                    | missing |
 |           | NETWORK        | WIFI_ERROR_TEXT                     | missing |
 |           | DISPLAY        | INTRO_TEXT                          | missing |
@@ -613,6 +629,7 @@ The following (sub)keys are missing:
 |           | ALERTS         | NEEDS_REBOOT                        | missing |
 |           | ALERTS         | BUTTON_REBOOT                       | missing |
 |           | ALERTS         | NEEDS_CONFIGURE                     | missing |
+|           | CONFIGURE      | NO_CONTACT                          | missing |
 |           | FEEDBACK       | (whole section)                     | missing |
 |           | SERVICES       | NO_HARDWARE_VOLUME                  | missing |
 |           | SERVICES       | HELP_ENABLED_UPMPDCLI               | missing |
@@ -648,6 +665,9 @@ The following (sub)keys are missing:
 |           | NETWORK        | ENABLING_INTERFACES                 | missing |
 |           | NETWORK        | DISABLING_INTERFACES                | missing |
 |           | NETWORK        | SCANNING                            | missing |
+|           | NETWORK        | WIFI_ONLY_TITLE                     | missing |
+|           | NETWORK        | WIFI_ONLY_TEXT                      | missing |
+|           | NETWORK        | BUTTON_WIFI_OFF                     | missing |
 |           | NETWORK        | WIFI_ERROR_TITLE                    | missing |
 |           | NETWORK        | WIFI_ERROR_TEXT                     | missing |
 |           | NETWORK        | METHOD_STATIC                       | missing |
@@ -761,6 +781,7 @@ The following (sub)keys are missing:
 |           | ALERTS         | NEEDS_REBOOT                        | missing |
 |           | ALERTS         | BUTTON_REBOOT                       | missing |
 |           | ALERTS         | NEEDS_CONFIGURE                     | missing |
+|           | CONFIGURE      | NO_CONTACT                          | missing |
 |           | FEEDBACK       | (whole section)                     | missing |
 |           | LOGIN          | TITLE_DEVICE                        | missing |
 |           | LOGIN          | SUBTITLE                            | missing |
@@ -883,6 +904,9 @@ The following (sub)keys are missing:
 |           | NETWORK        | ENABLING_INTERFACES                 | missing |
 |           | NETWORK        | DISABLING_INTERFACES                | missing |
 |           | NETWORK        | SCANNING                            | missing |
+|           | NETWORK        | WIFI_ONLY_TITLE                     | missing |
+|           | NETWORK        | WIFI_ONLY_TEXT                      | missing |
+|           | NETWORK        | BUTTON_WIFI_OFF                     | missing |
 |           | NETWORK        | WIFI_ERROR_TITLE                    | missing |
 |           | NETWORK        | WIFI_ERROR_TEXT                     | missing |
 |           | NETWORK        | METHOD_STATIC                       | missing |
@@ -1018,6 +1042,9 @@ The following (sub)keys are missing:
 |           | NETWORK        | ENABLING_INTERFACES                 | missing |
 |           | NETWORK        | DISABLING_INTERFACES                | missing |
 |           | NETWORK        | SCANNING                            | missing |
+|           | NETWORK        | WIFI_ONLY_TITLE                     | missing |
+|           | NETWORK        | WIFI_ONLY_TEXT                      | missing |
+|           | NETWORK        | BUTTON_WIFI_OFF                     | missing |
 |           | NETWORK        | WIFI_ERROR_TITLE                    | missing |
 |           | NETWORK        | WIFI_ERROR_TEXT                     | missing |
 |           | DISPLAY        | INTRO_TEXT                          | missing |
@@ -1067,6 +1094,7 @@ The following (sub)keys are missing:
 |           | ALERTS         | NEEDS_REBOOT                        | missing |
 |           | ALERTS         | BUTTON_REBOOT                       | missing |
 |           | ALERTS         | NEEDS_CONFIGURE                     | missing |
+|           | CONFIGURE      | NO_CONTACT                          | missing |
 |           | FEEDBACK       | (whole section)                     | missing |
 |           | SERVICES       | NO_HARDWARE_VOLUME                  | missing |
 |           | SERVICES       | HELP_ENABLED_UPMPDCLI               | missing |
