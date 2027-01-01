@@ -72,7 +72,7 @@
         "METHOD_STATIC": "Statyczna",
         "IP_ADDRESS": "Adres IP",
         "HELP_IP_ADDRESS": "Adres IP połączenia.",
-        "IP_NETMASK": "Maska Podsieci:",
+        "IP_NETMASK": "Maska Podsieci",
         "HELP_IP_NETMASK": "Maska podsieci połączenia.",
         "GATEWAY": "Brama",
         "HELP_GATEWAY": "Brama połączenia.",
@@ -94,12 +94,15 @@
         "NOT_SET": "Nie ustawiono"
     },
     "DISPLAY": {
+        "INTRO_TEXT": "W tej sekcji znajdziesz ustawienia ekranu podłączonego do tego urządzenia.",
         "ORIENTATION": "Orientacja",
         "HELP_ORIENTATION": "Jeśli ekran dotykowy jest odwrócony do góry nogami, obróć go za pomocą tej funkcji.",
         "ORIENTATION_NORMAL": "Normalna",
-        "ORIENTATION_FLIPPED": "Odwrócona", 
+        "ORIENTATION_FLIPPED": "Odwrócona",
         "ROON_DEFAULT_ZONE": "Domyślna Strefa Roon",
+        "HELP_ROON_DEFAULT_ZONE": "Wybierz strefę Roon, która ma być domyślnie wyświetlana na ekranie. Wpisz jej nazwę dokładnie tak, jak widnieje w Roon. Na ekranie dotykowym możesz też zmienić strefę bezpośrednio na ekranie.",
         "SOURCE": "Źródło wyświetlane na ekranie",
+        "HELP_SOURCE": "Wybierz, co ma pokazywać ekran. Opcja „Automatycznie” wyświetla to, co jest odtwarzane na tym urządzeniu. Możesz też wybrać strefę Roon, również na innym urządzeniu, albo Spotify Connect, Spotify Soloist lub Sendspin. Na ekranie dotykowym możesz zmienić źródło bezpośrednio na ekranie. Zmiana obowiązuje do następnego uruchomienia urządzenia.",
         "SOURCE_AUTO": "Automatycznie",
         "SOURCE_ROON": "Strefa Roon",
         "SCROLL_TITLES": "Przewiń Długie Tytuły",
@@ -125,16 +128,31 @@
         "ROON_ZONE": "Strefa Roon",
         "HELP_ROON_ZONE": "Wybierz strefę Roon, którą chcesz sterować za pomocą pilota. Wpisz jej nazwę dokładnie tak, jak w ustawieniach Roon.",
         "EXTENSION_HINT": "W Roon włącz rozszerzenie {{.constants.GLOBAL_PROD_NAME}} Remote Control dla tego urządzenia w sekcji Ustawienia → Rozszerzenia.",
+        "NO_SOURCE_CONTROL": "Roon nie jest jeszcze połączony z tym urządzeniem. Dlatego w trybie „Automatycznie” pilot i ekran nie będą podążać za odtwarzaniem w Roon. Aby powiązać Roon z tym urządzeniem, otwórz w Roon Ustawienia → Audio, wybierz strefę używaną przez to urządzenie i przejdź do jej konfiguracji. W sekcji „External source controls” wybierz „Add external source control”, a następnie wskaż to urządzenie:",
         "CONTROLS": "Pilot Steruje",
+        "HELP_CONTROLS": "Wybierz, czym ma sterować pilot. Opcja „Automatycznie” steruje odtwarzaniem na tym urządzeniu (Roon, Spotify Connect lub Sendspin). Opcja „Tym, co pokazuje ekran” pozwala sterować odtwarzaczem widocznym na ekranie tego urządzenia. Możesz też wskazać strefę Roon, również na innym urządzeniu.",
         "CONTROLS_AUTO": "Automatycznie",
         "CONTROLS_DISPLAY": "Tym, co pokazuje ekran",
-        "CONTROLS_ROON": "Strefą Roon"
+        "CONTROLS_ROON": "Strefa Roon"
     },
     "ADVANCED": {
         "INTRO_TEXT": "Sekcja zawiera ustawienia zaawansowane. Zmieniaj je tylko wtedy, gdy dokładnie wiesz, co robisz!",
         "UPDATE_CHANNEL": "Kanał Aktualizacji",
         "HELP_UPDATE_CHANNEL": "Kanał, którego {{.constants.GLOBAL_PROD_NAME}} używa do aktualizacji. Domyślnym kanałem jest kanał 'Stable'.",
         "AUTO_UPDATE": "Automatyczna Aktualizacja",
+        "REBOOT_TIME": "Godzina Ponownego Uruchomienia",
+        "REBOOT_WEEKDAY": "Dzień restartu",
+        "HELP_REBOOT_WEEKDAY": "Dzień tygodnia, w którym urządzenie {{.constants.GLOBAL_PROD_NAME}} ma się uruchamiać ponownie. W trybie „Co dwa tygodnie” urządzenie uruchomi się ponownie w wybranym dniu, co drugi tydzień.",
+        "REBOOT_MONTHDAY": "Dzień restartu",
+        "HELP_REBOOT_MONTHDAY": "Dzień miesiąca, w którym urządzenie {{.constants.GLOBAL_PROD_NAME}} ma się uruchamiać ponownie.",
+        "MONTHDAY_LAST": "Ostatni dzień miesiąca",
+        "WEEKDAY_Mon": "Poniedziałek",
+        "WEEKDAY_Tue": "Wtorek",
+        "WEEKDAY_Wed": "Środa",
+        "WEEKDAY_Thu": "Czwartek",
+        "WEEKDAY_Fri": "Piątek",
+        "WEEKDAY_Sat": "Sobota",
+        "WEEKDAY_Sun": "Niedziela",
         "WEB_AUTH": "Hasło Administratora",
         "HELP_WEB_AUTH": "Włącz logowanie za pomocą hasła do {{.constants.GLOBAL_PROD_NAME}} GUI.",
         "WEB_PASSWORD": "Hasło",
@@ -149,6 +167,8 @@
         "WOL_MACADDR_PLACEHOLDER": "Podaj prawidłowy adres MAC, np. dc:a6:32:ae:8e:7f",
         "ALARM_CLOCK": "Budzik",
         "HELP_ALARM_CLOCK": "Rozszerzenie TheAppgineer's Alarm Clock Extension umożliwia ustawienie alarmu dla danej strefy Roon.",
+        "TOUCHSCREEN_TYPE": "Typ ekranu",
+        "HELP_TOUCHSCREEN_TYPE": "Wybierz typ podłączonego ekranu.",
         "BUTTON_SHUTDOWN": "Wyłącz",
         "BUTTON_ROONBRIDGE": "Zainstaluj ponownie Roon Bridge",
         "BUTTON_FEEDBACK": "Wyślij opinię",
@@ -204,15 +224,15 @@
     "DOWN": {
         "BUTTON_RELOAD": "Odśwież"
     },
-        "DONATE": {
+    "DONATE": {
         "HEADER": "Przekaż darowiznę",
         "INTRO_TEXT": "{{.constants.GLOBAL_PROD_NAME}} to projekt hobbystyczny, a ja pokrywam związane z nim koszty, takie jak hosting i sprzęt. Projekt utrzymuje się z darowizn.",
         "OPTIONS_TEXT": "Istnieją następujące opcje darowizny:",
         "APPRECIATION_TEXT": "Każda darowizna jest bardzo ceniona!",
         "REGARDS_TEXT": "Pozdrawiam serdecznie,",
         "BUTTON_HOME": "POWRÓT"
-     },       
-        "INIT": {
+    },
+    "INIT": {
         "DONATIONS": "Darowizny",
         "DONATE_1": "Mam nadzieję, że korzystanie z tego produktu sprawi Ci przyjemność.",
         "DONATE_2": "są mile widziane!"
@@ -255,7 +275,7 @@
     },
     "CONFIGURE": {
         "IN_PROGRESS": "Trwa konfigurowanie urządzenia… Proszę nie przerywać tego procesu!"
-     },
+    },
     "LOGIN": {
         "TITLE": "Zaloguj się",
         "PASSWORD": "Hasło",
