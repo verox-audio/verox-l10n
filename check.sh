@@ -88,11 +88,49 @@ is_valid_json_file()
    fi
 }
 
+# compare a translation file with the master file, one line per difference:
+#    what<TAB>section<TAB>key
+# jq does the whole file in one go; running it for every key took minutes
+_compare()
+{
+   jq -r --slurpfile master $MASTER '
+      . as $lang | $master[0] as $en |
+
+      # what the translation lacks
+      ( $en | keys_unsorted[] ) as $k |
+      if $lang | has($k) | not
+      then [ "no_section", $k, "" ]
+      else
+         ( $en[$k] | keys_unsorted[] ) as $l |
+         $lang[$k][$l] as $text |
+         if $text == null then [ "missing", $k, $l ]
+         elif $text == "" then [ "empty", $k, $l ]
+         else empty end
+      end
+      | @tsv' "$1"
+
+   # and the reverse: what the translation has, but the master file does not
+   jq -r --slurpfile master $MASTER '
+      . as $lang | $master[0] as $en |
+
+      ( $lang | keys_unsorted[] ) as $k |
+      if $en | has($k) | not
+      then [ "unknown_section", $k, "" ]
+      else
+         ( $lang[$k] | keys_unsorted[] ) as $l |
+         if $en[$k] | has($l) then empty else [ "unknown", $k, $l ] end
+      end
+      | @tsv' "$1"
+}
+
+# the number of issues ends up in $issues: a return value stops at 255
 check_for_missing_keys()
 {
    local f=$1
    local lang=$( basename $f .json )
-   local issues=0
+   local name="${bold}$( basename $f )${normal}"
+   local what k l
+   issues=0
 
    if [ ! -r $f ]
    then
@@ -101,71 +139,35 @@ check_for_missing_keys()
 
    if ! is_valid_json_file $f
    then
-      _abort "not a valid json file: ${bold}$( basename $f )${normal}"
+      _abort "not a valid json file: $name"
    fi
 
-   # iterate over the toplevel keys
-   while read k
+   while IFS=$'\t' read -r what k l
    do
-      _debug "checking toplevel key $k"
-
-      # does this toplevel key even exist?
-      if [ $( cat $f | jq -r 'keys_unsorted[]' | grep -cxF -- "$k" ) -eq 0 ]
-      then
-         _warning "toplevel key $k not found in ${bold}$( basename $f )${normal}"
-	 _todo "$lang" "$k" "(whole section)" "missing"
-	 ((issues = issues + 1))
-      else
-         # the toplevel key exists, now let's check the subkeys
-         while read l
-	 do
-            _debug "checking toplevel key $k, sublevel key $l"
-            sk=$( cat $f | jq -r ".${k} | .${l}" )
-            if [ "$sk" = "null" ]
-            then
-               _warning "key $k, sublevel key $l not found in ${bold}$( basename $f )${normal}"
-               _todo "$lang" "$k" "$l" "missing"
-	       ((issues = issues + 1))
-            else
-               # subkey exists, but make sure it's not empty
-               if [ -z "$sk" ]
-               then
-                  _warning "key $k, sublevel key $l found, but empty in ${bold}$( basename $f )${normal}"
-                  _todo "$lang" "$k" "$l" "empty"
-	          ((issues = issues + 1))
-               fi
-            fi
-         done < <( cat en-US.json| jq -r ".${k} | keys_unsorted[]" )
-      fi
-   done < <( cat $MASTER | jq -r 'keys_unsorted[]' )
-
-   # let's do a reverse check: does the translation file has keys
-   # that don't exist at all (in the master file)
-
-   cat $f | jq -r 'keys_unsorted[]' |
-   while read k
-   do
-      _debug "reverse checking toplevel key $k"
-
-      # does this toplevel key even exist?
-      if [ $( cat $MASTER | jq -r 'keys_unsorted[]' | grep -cxF -- "$k" ) -eq 0 ]
-      then
-         echo "ERROR: ${bold}$( basename $f )${normal}: toplevel $k not found in MASTER"
-      else
-         # the toplevel key exists, now let's check the subkeys
-	 cat $f | jq -r ".${k} | keys_unsorted[]" |
-         while read l
-	 do
-            _debug "reverse checking toplevel key $k, sublevel key $l"
-	    if [ $( cat $MASTER | jq -r ".${k} | keys_unsorted[]" | grep -cxF -- "$l" ) -eq 0 ]
-	    then
-               echo "ERROR: ${bold}$( basename $f )${normal}: key $k, sublevel key $l not found in MASTER"
-	    fi
-	 done
-      fi
-   done
-
-   return $issues
+      case $what in
+         no_section)
+            _warning "toplevel key $k not found in $name"
+            _todo "$lang" "$k" "(whole section)" "missing"
+            (( issues = issues + 1 ))
+            ;;
+         missing)
+            _warning "key $k, sublevel key $l not found in $name"
+            _todo "$lang" "$k" "$l" "missing"
+            (( issues = issues + 1 ))
+            ;;
+         empty)
+            _warning "key $k, sublevel key $l found, but empty in $name"
+            _todo "$lang" "$k" "$l" "empty"
+            (( issues = issues + 1 ))
+            ;;
+         unknown_section)
+            echo "ERROR: $name: toplevel $k not found in MASTER"
+            ;;
+         unknown)
+            echo "ERROR: $name: key $k, sublevel key $l not found in MASTER"
+            ;;
+      esac
+   done < <( _compare $f )
 }
 
 ########################################################################################################################
@@ -200,9 +202,8 @@ do
    echo
    echo "found language file: ${bold}$( basename $file )${normal}"
    check_for_missing_keys $file
-   nr=$?
 
-   if [ $nr -eq 0 ]
+   if [ $issues -eq 0 ]
    then
       echo "no issues found!"
       _todo "$( basename $file .json )" "" "" "up to date"
