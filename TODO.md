@@ -23,6 +23,7 @@ The following (sub)keys are missing:
 |           | AUDIO          | STATUS_NOT_ACTIVE                   | missing |
 |           | AUDIO          | STATUS_AFTER_RESTART                | missing |
 |           | AUDIO          | STATUS_NO_DAC                       | missing |
+|           | AUDIO          | STATUS_NO_HAT                       | missing |
 |           | AUDIO          | DAPM_5_SECONDS                      | missing |
 |           | AUDIO          | DAPM_30_SECONDS                     | missing |
 |           | AUDIO          | DAPM_1_MINUTE                       | missing |
@@ -172,6 +173,7 @@ The following (sub)keys are missing:
 |           | AUDIO          | STATUS_NOT_ACTIVE                   | missing |
 |           | AUDIO          | STATUS_AFTER_RESTART                | missing |
 |           | AUDIO          | STATUS_NO_DAC                       | missing |
+|           | AUDIO          | STATUS_NO_HAT                       | missing |
 |           | AUDIO          | DAPM_5_SECONDS                      | missing |
 |           | AUDIO          | DAPM_30_SECONDS                     | missing |
 |           | AUDIO          | DAPM_1_MINUTE                       | missing |
@@ -316,6 +318,7 @@ The following (sub)keys are missing:
 |           | AUDIO          | STATUS_NOT_ACTIVE                   | missing |
 |           | AUDIO          | STATUS_AFTER_RESTART                | missing |
 |           | AUDIO          | STATUS_NO_DAC                       | missing |
+|           | AUDIO          | STATUS_NO_HAT                       | missing |
 |           | AUDIO          | DAPM_5_SECONDS                      | missing |
 |           | AUDIO          | DAPM_30_SECONDS                     | missing |
 |           | AUDIO          | DAPM_1_MINUTE                       | missing |
@@ -414,6 +417,7 @@ The following (sub)keys are missing:
 |           | AUDIO          | STATUS_NOT_ACTIVE                   | missing |
 |           | AUDIO          | STATUS_AFTER_RESTART                | missing |
 |           | AUDIO          | STATUS_NO_DAC                       | missing |
+|           | AUDIO          | STATUS_NO_HAT                       | missing |
 |           | AUDIO          | DAPM_5_SECONDS                      | missing |
 |           | AUDIO          | DAPM_30_SECONDS                     | missing |
 |           | AUDIO          | DAPM_1_MINUTE                       | missing |
@@ -558,6 +562,7 @@ The following (sub)keys are missing:
 |           | AUDIO          | STATUS_NOT_ACTIVE                   | missing |
 |           | AUDIO          | STATUS_AFTER_RESTART                | missing |
 |           | AUDIO          | STATUS_NO_DAC                       | missing |
+|           | AUDIO          | STATUS_NO_HAT                       | missing |
 |           | AUDIO          | DAPM_5_SECONDS                      | missing |
 |           | AUDIO          | DAPM_30_SECONDS                     | missing |
 |           | AUDIO          | DAPM_1_MINUTE                       | missing |
@@ -653,6 +658,7 @@ The following (sub)keys are missing:
 |           | AUDIO          | STATUS_NOT_ACTIVE                   | missing |
 |           | AUDIO          | STATUS_AFTER_RESTART                | missing |
 |           | AUDIO          | STATUS_NO_DAC                       | missing |
+|           | AUDIO          | STATUS_NO_HAT                       | missing |
 |           | AUDIO          | DAPM_5_SECONDS                      | missing |
 |           | AUDIO          | DAPM_30_SECONDS                     | missing |
 |           | AUDIO          | DAPM_1_MINUTE                       | missing |
@@ -892,6 +898,7 @@ The following (sub)keys are missing:
 |           | AUDIO          | STATUS_NOT_ACTIVE                   | missing |
 |           | AUDIO          | STATUS_AFTER_RESTART                | missing |
 |           | AUDIO          | STATUS_NO_DAC                       | missing |
+|           | AUDIO          | STATUS_NO_HAT                       | missing |
 |           | AUDIO          | DAPM_5_SECONDS                      | missing |
 |           | AUDIO          | DAPM_30_SECONDS                     | missing |
 |           | AUDIO          | DAPM_1_MINUTE                       | missing |
@@ -1030,6 +1037,7 @@ The following (sub)keys are missing:
 |           | AUDIO          | STATUS_NOT_ACTIVE                   | missing |
 |           | AUDIO          | STATUS_AFTER_RESTART                | missing |
 |           | AUDIO          | STATUS_NO_DAC                       | missing |
+|           | AUDIO          | STATUS_NO_HAT                       | missing |
 |           | AUDIO          | DAPM_5_SECONDS                      | missing |
 |           | AUDIO          | DAPM_30_SECONDS                     | missing |
 |           | AUDIO          | DAPM_1_MINUTE                       | missing |

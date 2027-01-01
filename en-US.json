@@ -58,6 +58,7 @@
         "STATUS_NOT_ACTIVE": "Not active",
         "STATUS_AFTER_RESTART": "Active after a restart",
         "STATUS_NO_DAC": "No DAC found",
+        "STATUS_NO_HAT": "HAT not found",
         "DAPM_5_SECONDS": "5 seconds",
         "DAPM_30_SECONDS": "30 seconds",
         "DAPM_1_MINUTE": "1 minute",
